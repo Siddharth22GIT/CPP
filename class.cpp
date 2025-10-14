@@ -188,3 +188,45 @@
 // }
 
 
+//! ARRAYS(DSA)
+
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int arr[5] = {1,2,3,4,5};
+    
+//     for(int i = 0; i<5; i++){
+//         cout<<arr[i]<<endl;
+//     }
+//     return 0;
+// }
+
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int arr[10] = {1, 2, 3, 4, 5}; 
+    int n = 5;                       
+    int index, element;
+
+    cout << "Enter the index: ";
+    cin >> index;
+    cout << "Enter the element: ";
+    cin >> element;
+
+    for (int i = n; i > index; i--) {
+        arr[i] = arr[i - 1];
+    }
+    arr[index] = element;
+    n++;
+
+    cout << "The updated array is: ";
+    for (int i = 0; i < n; i++) {
+        cout << arr[i] << " ";
+    }
+    cout << endl;
+    return 0;
+}
