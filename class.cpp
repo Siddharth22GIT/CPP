@@ -131,5 +131,33 @@
 
 
 //! DATA TYPES PRIORITY: boolean < char < short int < int < unsigned int < long < unsigned long long < float < double < long double
+//? In IMPLICIT CONVERSION the compiler automatically converts one data type into another.
+//? IN EXPLICIT CONVERSION you manually change the data type.
+
+
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+    //? IMPLICIT
+
+    // int x = 3;
+    // char y = 'a';
+    
+    // if(x<y) cout<<"y is greater than x"<<endl;
+    // else cout<<"x is greater than y";
+
+    // int x = 3;
+    // float y = 5.45;
+
+    // cout<<x+y<<endl;
+
+    //? EXPLICIT
+
+    // float x = 5.23;
+    // cout << int(x);
+    // return 0;
+// }
 
 
