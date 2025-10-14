@@ -15,9 +15,7 @@
 //     return 0;
 // }
 
-
 //! Introduction to constant...
-
 
 // #include <iostream>
 // #define pi 3.14;
@@ -33,8 +31,6 @@
 //     cout << pi;
 //     return 0;
 // }
-
-
 
 //! Introduction to local and global variables...
 // #include<iostream>
@@ -54,7 +50,6 @@
 //     return 0;
 // }
 
-
 //! Introduction to data-types...
 
 // #include<iostream>
@@ -65,7 +60,6 @@
 //     cout<<"The size of int x is: "<<sizeof(x)<<endl;
 //     return 0;
 // }
-
 
 //! Range of data types...
 
@@ -84,7 +78,7 @@
 
 // int main(){
 //      long x;
-//      cout<<"The size of long is: "<<sizeof(x);                 
+//      cout<<"The size of long is: "<<sizeof(x);
 //     return 0;
 // }
 
@@ -92,10 +86,9 @@
 // using namespace std;
 
 // int main(){
-//       cout<<"The size of long long int is: "<<sizeof(long long);                  
+//       cout<<"The size of long long int is: "<<sizeof(long long);
 //     return 0;
 // }
-
 
 // #include<iostream>
 // #include<bits/stdc++.h>
@@ -112,7 +105,6 @@
 //     return 0;
 // }
 
-
 //! Time and space complexity...
 
 // #include<iostream>
@@ -120,7 +112,7 @@
 
 // int main(){
 //     int n = 5;
-    
+
 //     for(int i = 0; i<n; i++){
 //         for(int j = 0; j<i; j++){
 //             cout<<"Hi"<<endl;
@@ -129,35 +121,70 @@
 //     return 0;
 // }
 
-
 //! DATA TYPES PRIORITY: boolean < char < short int < int < unsigned int < long < unsigned long long < float < double < long double
 //? In IMPLICIT CONVERSION the compiler automatically converts one data type into another.
 //? IN EXPLICIT CONVERSION you manually change the data type.
-
-
 
 // #include<iostream>
 // using namespace std;
 
 // int main(){
-    //? IMPLICIT
+//? IMPLICIT
 
-    // int x = 3;
-    // char y = 'a';
-    
-    // if(x<y) cout<<"y is greater than x"<<endl;
-    // else cout<<"x is greater than y";
+// int x = 3;
+// char y = 'a';
 
-    // int x = 3;
-    // float y = 5.45;
+// if(x<y) cout<<"y is greater than x"<<endl;
+// else cout<<"x is greater than y";
 
-    // cout<<x+y<<endl;
+// int x = 3;
+// float y = 5.45;
 
-    //? EXPLICIT
+// cout<<x+y<<endl;
 
-    // float x = 5.23;
-    // cout << int(x);
-    // return 0;
+//? EXPLICIT
+
+// float x = 5.23;
+// cout << int(x);
+// return 0;
+// }
+
+//! CONDITIONALS
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int n;
+//     cout<<"Enter a number: ";
+//     cin>>n;
+
+//     if(n%9 == 0){
+//         cout<<"The number is divisible by 9."<<endl;
+//     }else{
+//         cout<<"The number is not divisible by 9."<<endl;
+//     }
+//     return 0;
+// }
+
+//! IF ELSE LADDER
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     char ch;
+//     cin>>ch;
+
+//     if(ch == 'A'){
+//         cout<<"Character matched✌️"<<endl;
+//     }
+//     else if(ch == 'Z'){
+//         cout<<"Character matched✌️"<<endl;
+//     }else{
+//         cout<<"Character mismatch!";
+//     }
+//     return 0;
 // }
 
 
