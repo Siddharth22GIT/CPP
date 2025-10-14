@@ -129,3 +129,7 @@
 //     return 0;
 // }
 
+
+//! DATA TYPES PRIORITY: boolean < char < short int < int < unsigned int < long < unsigned long long < float < double < long double
+
+
