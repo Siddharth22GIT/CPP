@@ -203,30 +203,58 @@
 //     return 0;
 // }
 
+//? Insertion of an element in an array
+
+// #include <iostream>
+// using namespace std;
+
+// int main() {
+//     int arr[10] = {1, 2, 3, 4, 5}; 
+//     int n = 5;                       
+//     int index, element;
+
+//     cout << "Enter the index: ";
+//     cin >> index;
+//     cout << "Enter the element: ";
+//     cin >> element;
+
+//     for (int i = n; i > index; i--) {
+//         arr[i] = arr[i - 1];
+//     }
+//     arr[index] = element;
+//     n++;
+
+//     cout << "The updated array is: ";
+//     for (int i = 0; i < n; i++) {
+//         cout << arr[i] << " ";
+//     }
+//     cout << endl;
+//     return 0;
+// }
+
+
+//? Deletion of an element from an array
 
 #include <iostream>
 using namespace std;
 
 int main() {
-    int arr[10] = {1, 2, 3, 4, 5}; 
-    int n = 5;                       
-    int index, element;
+    int arr[10] = {1, 2, 3, 4, 5};
+    int n = 5;
+    int index;
 
     cout << "Enter the index: ";
     cin >> index;
-    cout << "Enter the element: ";
-    cin >> element;
 
-    for (int i = n; i > index; i--) {
-        arr[i] = arr[i - 1];
-    }
-    arr[index] = element;
-    n++;
-
+    for (int i = index; i < n - 1; i++) {
+        arr[i] = arr[i + 1];
+    }  n--;
+    
     cout << "The updated array is: ";
     for (int i = 0; i < n; i++) {
         cout << arr[i] << " ";
     }
     cout << endl;
+
     return 0;
 }
