@@ -1,0 +1,134 @@
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     cout << "Coffee to code";
+//     return 0;
+// }
+
+// #include<iostream>
+// using namespace std;
+// int main(){
+//     int n;
+//     cin >> n;
+//     cout << n;
+//     return 0;
+// }
+
+
+//! Introduction to constant...
+
+
+// #include <iostream>
+// #define pi 3.14;
+// using namespace std;
+
+// int main()
+// {
+
+//     const int x = 28;
+//? You cannot change the value of a constant after declaring it as a constant.
+
+//     cout << x << endl;
+//     cout << pi;
+//     return 0;
+// }
+
+
+
+//! Introduction to local and global variables...
+// #include<iostream>
+// int x = 100;
+
+// using namespace std;
+
+// void f(){
+//     int x = 28;
+//     cout<<"The value in f: "<<x<<endl;
+
+// }
+
+// int main(){
+//     f();
+//     cout<<"The value in main: "<<x<<endl;
+//     return 0;
+// }
+
+
+//! Introduction to data-types...
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int x;
+//     cout<<"The size of int x is: "<<sizeof(x)<<endl;
+//     return 0;
+// }
+
+
+//! Range of data types...
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int x = INT32_MAX+ 1;
+
+//     cout<<x;
+//     return 0;
+// }
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//      long x;
+//      cout<<"The size of long is: "<<sizeof(x);                 
+//     return 0;
+// }
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//       cout<<"The size of long long int is: "<<sizeof(long long);                  
+//     return 0;
+// }
+
+
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+
+// int main(){
+//     string s;
+
+//     cout<<"Enter your string: "<<endl;
+//     getline(cin, s);
+
+//     cout<<"Your string is: "<<s<<endl;
+
+//     return 0;
+// }
+
+
+//! Time and space complexity...
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int n = 5;
+    
+//     for(int i = 0; i<n; i++){
+//         for(int j = 0; j<i; j++){
+//             cout<<"Hi"<<endl;
+//         }
+//     }
+//     return 0;
+// }
+
+
+//! Time complexity is the relation between the time taken by the algorithm and the size of the input.
+
