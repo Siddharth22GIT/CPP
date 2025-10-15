@@ -1,0 +1,4 @@
+1. If the element is 0 then it pops Out.
+   and the two arrays merge in ascending order.
+
+
