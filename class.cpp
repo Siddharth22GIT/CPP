@@ -235,26 +235,74 @@
 
 //? Deletion of an element from an array
 
-#include <iostream>
-using namespace std;
+// #include <iostream>
+// using namespace std;
 
-int main() {
-    int arr[10] = {1, 2, 3, 4, 5};
-    int n = 5;
-    int index;
+// int main() {
+//     int arr[10] = {1, 2, 3, 4, 5};
+//     int n = 5;
+//     int index;
 
-    cout << "Enter the index: ";
-    cin >> index;
+//     cout << "Enter the index: ";
+//     cin >> index;
 
-    for (int i = index; i < n - 1; i++) {
-        arr[i] = arr[i + 1];
-    }  n--;
-    
-    cout << "The updated array is: ";
-    for (int i = 0; i < n; i++) {
-        cout << arr[i] << " ";
-    }
-    cout << endl;
+//     for (int i = index; i < n - 1; i++) {
+//         arr[i] = arr[i + 1];
+//     }  n--;
 
-    return 0;
-}
+//     cout << "The updated array is: ";
+//     for (int i = 0; i < n; i++) {
+//         cout << arr[i] << " ";
+//     }
+//     cout << endl;
+
+//     return 0;
+// }
+
+
+//! LEETCODE 860 Lemonade Stall
+
+
+// #include <iostream>
+// using namespace std;
+
+// int main() {
+//     int bills[] = {5, 5, 5, 10, 20};
+//     int n = sizeof(bills) / sizeof(bills[0]);
+//     int five = 0, ten = 0;
+//     bool possible = true;
+
+//     for (int i = 0; i < n; i++) {
+//         if (bills[i] == 5) {
+//             five++;
+//         } else if (bills[i] == 10) {
+//             if (five > 0) {
+//                 five--;
+//                 ten++;
+//             } else {
+//                 possible = false;
+//                 break;
+//             }
+//         } else {
+//             if (ten > 0 && five > 0) {
+//                 ten--;
+//                 five--;
+//             } else if (five >= 3) {
+//                 five -= 3;
+//             } else {
+//                 possible = false;
+//                 break;
+//             }
+//         }
+//     }
+
+//     if (possible) {
+//         cout << "true" << endl;
+//     } else {
+//         cout << "false" << endl;
+//     }
+
+//     return 0;
+// }
+
+
