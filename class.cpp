@@ -187,16 +187,14 @@
 //     return 0;
 // }
 
-
 //! ARRAYS(DSA)
-
 
 // #include<iostream>
 // using namespace std;
 
 // int main(){
 //     int arr[5] = {1,2,3,4,5};
-    
+
 //     for(int i = 0; i<5; i++){
 //         cout<<arr[i]<<endl;
 //     }
@@ -209,8 +207,8 @@
 // using namespace std;
 
 // int main() {
-//     int arr[10] = {1, 2, 3, 4, 5}; 
-//     int n = 5;                       
+//     int arr[10] = {1, 2, 3, 4, 5};
+//     int n = 5;
 //     int index, element;
 
 //     cout << "Enter the index: ";
@@ -231,7 +229,6 @@
 //     cout << endl;
 //     return 0;
 // }
-
 
 //? Deletion of an element from an array
 
@@ -259,9 +256,7 @@
 //     return 0;
 // }
 
-
 //! LEETCODE 860 Lemonade Stall
-
 
 // #include <iostream>
 // using namespace std;
@@ -305,7 +300,6 @@
 //     return 0;
 // }
 
-
 //! 2-D Array
 
 // #include<iostream>
@@ -318,13 +312,46 @@
 //         {7,8,9},
 //         {5,6,4},
 //     };
-    
+
 //     for(int i = 0; i<5; i++){
 //         for(int j = 0; j<4; j++){
 //             cout<< arr[i][j]<<" ";
 //         }
 //         cout<<endl;
 //     }
+//     return 0;
+// }
+
+//! Taking two arrays and adding them
+
+// #include <iostream>
+// using namespace std;
+
+// int main()
+// {
+//     int arr1[5][4] = {
+//         {1, 2, 3},
+//         {4, 5, 6},
+//         {7, 8, 9},
+//         {5, 6, 4},
+//     };
+
+//     int arr2[5][4] = {
+//         {7, 2, 3},
+//         {4, 9, 6},
+//         {2, 8, 0},
+//         {1, 3, 4},
+//     };
+
+//     for (int i = 0; i < 5; i++)
+//     {
+//         for (int j = 0; j < 4; j++)
+//         {
+//             cout << arr1[i][j] + arr2[i][j] << " ";
+//         }
+//         cout << endl;
+//     }
+
 //     return 0;
 // }
 
