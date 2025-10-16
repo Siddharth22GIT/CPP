@@ -357,22 +357,49 @@
 
 //! JUMPSPACES
 
+// #include<iostream>
+// using namespace std;
 
-#include<iostream>
-using namespace std;
+// int main(){
+//     int n;
+//     cout<<"Enter the limit: ";
+//     cin>>n;
+//     for(int i = 1; i<=n; i++){
+//         if(i%2 != 0){
+//             cout<<i<<" ";
+//         }else{
+//             continue;
+//         }
+//     }
+//     return 0;
+// }
 
-int main(){
-    int n;
-    cout<<"Enter the limit: ";
-    cin>>n;
+//! FUNCTIONS
+//? CALL BY VALUE AND CALL BY REFERENCE
 
-    for(int i = 1; i<=n; i++){
-        if(i%2 !=0){
-            cout<<i<<" ";
-        }else{
-            continue;
-        }
-        
-    }
-    return 0;
-}
+// #include <iostream>
+// using namespace std;
+
+// int typeofnum(int &x)
+// {
+//     x = 100;
+//     cout << x << endl;
+//     //! CBR
+// }
+
+// int type2ofnum(int y)
+// {
+//     y = 50;
+//     cout << y << endl;
+//     //! CBV
+// }
+// int main()
+// {
+//     int x = 20;
+//     cout << x << endl;
+
+//     typeofnum(x);
+
+//     type2ofnum(x);
+//     return 0;
+// }
