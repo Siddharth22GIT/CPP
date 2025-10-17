@@ -403,3 +403,64 @@
 //     type2ofnum(x);
 //     return 0;
 // }
+
+//! STRUCTURE, UNION AND CLASSES
+//! CONSTRUCTORS
+
+// #include <iostream>
+// using namespace std;
+
+// class Student
+// {
+//     int age = 20;
+//     int marks = 93;
+//     string name = "Sid";
+
+// public:
+//     void display()
+//     {
+//         cout << "Marks are: " << marks << endl;
+//     }
+
+//     void setName(string s)
+//     {
+//         name = s;
+//         cout << "Name: " << name << endl;
+//     }
+// };
+
+// class Brand
+// {
+//     string name;
+//     int year;
+//     int speed;
+
+// public:
+//     Brand(string a, int b, int c)
+//     {
+//         name = a;
+//         year = b;
+//         speed = c;
+//     }
+
+//     void DisplayBrand(){
+//         cout << "Name: " << name <<endl;
+//         cout << "year: " << year <<endl;
+//         cout << "speed: " << speed <<endl;
+//     }
+// };
+
+// int main()
+// {
+//     // Student s;
+//     // s.display();
+//     // s.setName("Meet");
+
+//     Brand car("Aston_Martin", 2020, 250);
+
+//     car.DisplayBrand();
+
+//     return 0;
+// }
+
+
