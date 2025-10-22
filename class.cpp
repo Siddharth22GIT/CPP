@@ -452,9 +452,9 @@
 
 // int main()
 // {
-     // Student s;
-    // s.display();
-    // s.setName("Meet");
+// Student s;
+// s.display();
+// s.setName("Meet");
 
 //     Brand car("Aston_Martin", 2020, 250);
 
@@ -462,5 +462,70 @@
 
 //     return 0;
 // }
+
+
+// #include <iostream>
+// #include <string>
+// using namespace std;
+
+// class Student
+// {
+// public:
+//     int marks;
+//     string name;
+//     int age;
+
+//     Student(int m, string n, int a)
+//     {
+//         marks = m;
+//         name = n;
+//         age = a;
+//     }
+
+//     void display()
+//     {
+//         cout << marks<< endl;
+//         cout << name<< endl;
+//         cout << age<< endl;
+//     }
+// };
+// int main()
+// {
+//     Student s1(10, "Bruce", 20);
+//     Student s2(1,"Flash",23);
+    
+//     s1.display();
+//     s2.display();
+
+//     return 0;
+// }
+
+
+//! To avoid extra overhead(stacking of functions then we use INLINE FUNCTIONS)
+//? The compiler decides whether to keep a function written directly in main as inline or not.
+
+
+//! How to make a function non inline inside the class.
+
+// #include<iostream>
+// using namespace std;
+
+// class Student{
+//     public:
+//     int marks;
+    
+//     void display(); 
+
+// void Student::display(){
+//     cout<<marks<<endl;
+// };
+
+// int main(){
+//     Student s;
+//     s.marks = 20;
+//     s.display();;                    
+//     return 0;
+// }
+
 
 
