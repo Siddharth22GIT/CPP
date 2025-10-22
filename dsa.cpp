@@ -33,7 +33,7 @@
 
 // int main(){
 //     int arr[] = {0, 1, 2, 5, 8};
-    
+
 //     int i = 0;
 //     int r = 4;
 //     int target;
@@ -51,9 +51,60 @@
 //         }else{
 //             i = med - 1;
 //         }
-//     }   
+//     }
 //     cout<<"Not found";
 //     return 0;
 // }
 
 
+
+//! SELECTION SORTING
+
+// #include <iostream>
+// using namespace std;
+
+// int main() {
+//     int arr[] = {5, 7, 3, 2, 4, 0, 1, 9};
+//     int n = sizeof(arr) / sizeof(arr[0]);
+//     int min;
+
+//     for (int i = 0; i < n - 1; i++) {
+//         min = i;
+//         for (int j = i + 1; j < n; j++) {
+//             if (arr[j] < arr[min]) {
+//                 min = j;
+//             }
+//         }
+//             swap(arr[i], arr[min]);
+//     }
+//     cout << "Sorted array: ";
+//     for (int i = 0; i < n; i++) {
+//         cout << arr[i] << " ";
+//     }
+//     cout << endl;
+
+//     return 0;
+// }
+
+
+//! INSERTION SORT
+
+// #include <iostream>
+// using namespace std;
+
+// int main() {
+//     int arr[] = {10, 8, 6, 4, 0};
+//     int n = sizeof(arr) / sizeof(arr[0]);
+
+//     for (int i = 0; i < n; i++) {
+//         int j = i;
+//         while (j > 0 && arr[j-1] > arr[j]) {
+//            swap(arr[j], arr[j-1]);
+//            j--;
+//         }   
+//     }
+//     for(int i = 0; i<n; i++){
+//         cout<<arr[i]<<" ";
+//     }
+//     return 0;
+// }

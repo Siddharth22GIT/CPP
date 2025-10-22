@@ -603,34 +603,36 @@
 
 //! DATA HIDING USING FRIEND
 
-#include <iostream>
-using namespace std;
+// #include <iostream>
+// using namespace std;
 
-class Student
-{
-private:
-    int marks;
-    int age;
+// class Student
+// {
+// private:
+//     int marks;
+//     int age;
 
-public:
-    Student(int m, int a)
-    {
-        age = a;
-        marks = m;
-    }
+// public:
+//     Student(int m, int a)
+//     {
+//         age = a;
+//         marks = m;
+//     }
     
-    friend void display(Student s);
-};
+//     friend void display(Student s);
+// };
 
-void display(Student s)
-{
-    cout << s.marks << endl;
-    cout << s.age << endl;
-}
+// void display(Student s)
+// {
+//     cout << s.marks << endl;
+//     cout << s.age << endl;
+// }
 
-int main()
-{
-    Student a(20, 20);
-    display(a);
-    return 0;
-}
+// int main()
+// {
+//     Student a(20, 20);
+//     display(a);
+//     return 0;
+// }
+
+
