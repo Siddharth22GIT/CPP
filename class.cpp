@@ -545,7 +545,7 @@
 //         wheels = w;
 //         type = t;
 //     }
-
+//? STATIC MEMBERS CAN ONLY ACCESS OTHER STATIC MEMBERS
 //     static void display(){
 //         cout<<wheels;
 //     }
@@ -563,4 +563,25 @@
 //     return 0;
 // }
 
+
+//! DEFAULT ARGUMENTS
+//? Default arguments are always passed in the last.
+
+// #include<iostream>
+// #include<string>
+// using namespace std;
+
+// void display(string name1, string name2 = "Vivek"){
+//     cout<<name1<<endl;
+//     cout<<name2<<endl;
+// }
+// int main(){
+//      display("Shivam");   
+//      display("Shivam", "Aston");                
+//     return 0;
+// }
+
+
+
+//! METHOD OR FUNCTION OVERLOADING
 
