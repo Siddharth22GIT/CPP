@@ -463,7 +463,6 @@
 //     return 0;
 // }
 
-
 // #include <iostream>
 // #include <string>
 // using namespace std;
@@ -493,17 +492,15 @@
 // {
 //     Student s1(10, "Bruce", 20);
 //     Student s2(1,"Flash",23);
-    
+
 //     s1.display();
 //     s2.display();
 
 //     return 0;
 // }
 
-
 //! To avoid extra overhead(stacking of functions then we use INLINE FUNCTIONS)
 //? The compiler decides whether to keep a function written directly in main as inline or not.
-
 
 //! How to make a function non inline inside the class.
 
@@ -513,8 +510,8 @@
 // class Student{
 //     public:
 //     int marks;
-    
-//     void display(); 
+
+//     void display();
 
 // void Student::display(){
 //     cout<<marks<<endl;
@@ -523,13 +520,11 @@
 // int main(){
 //     Student s;
 //     s.marks = 20;
-//     s.display();;                    
+//     s.display();;
 //     return 0;
 // }
 
-
 //! Use of STATIC KEYWORD
-
 
 // #include<iostream>
 // #include<string>
@@ -556,13 +551,12 @@
 // int main(){
 //      Vehicle v1(2,"Bike");
 //      Vehicle v2(4,"Car");
-//      v1.wheels = 6;   
+//      v1.wheels = 6;
 //      v1.display();
 //      cout<<endl;
-//      v2.display();                
+//      v2.display();
 //     return 0;
 // }
-
 
 //! DEFAULT ARGUMENTS
 //? Default arguments are always passed in the last.
@@ -576,12 +570,36 @@
 //     cout<<name2<<endl;
 // }
 // int main(){
-//      display("Shivam");   
-//      display("Shivam", "Aston");                
+//      display("Shivam");
+//      display("Shivam", "Aston");
 //     return 0;
 // }
 
 
 
 //! METHOD OR FUNCTION OVERLOADING
+
+// #include <iostream>
+// using namespace std;
+
+// class Student
+// {
+// public:
+//     void display(int marks)
+//     {
+//         cout << marks << endl;
+//     }
+//     void display(int a, int b)
+//     {
+//         cout << a << endl;
+//     }
+// };
+// int main()
+// {
+//     Student s;
+//     s.display(30);
+//     s.display(10, 20);
+//     return 0;
+// }
+
 
