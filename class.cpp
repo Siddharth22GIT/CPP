@@ -528,4 +528,39 @@
 // }
 
 
+//! Use of STATIC KEYWORD
+
+
+// #include<iostream>
+// #include<string>
+
+// using namespace std;
+
+// class Vehicle{
+//     public:
+//     static int wheels;
+//     string type;
+
+//     Vehicle(int w, string t){
+//         wheels = w;
+//         type = t;
+//     }
+
+//     static void display(){
+//         cout<<wheels;
+//     }
+// };
+
+// int Vehicle::wheels = 4;
+
+// int main(){
+//      Vehicle v1(2,"Bike");
+//      Vehicle v2(4,"Car");
+//      v1.wheels = 6;   
+//      v1.display();
+//      cout<<endl;
+//      v2.display();                
+//     return 0;
+// }
+
 
