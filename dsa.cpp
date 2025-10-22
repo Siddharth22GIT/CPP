@@ -28,30 +28,32 @@
 
 //? BINARY SEARCH
 
-#include<iostream>
-using namespace std;
+// #include<iostream>
+// using namespace std;
 
-int main(){
-    int arr[] = {0, 1, 2, 5, 8};
+// int main(){
+//     int arr[] = {0, 1, 2, 5, 8};
     
-    int i = 0;
-    int r = 4;
-    int target;
-    cin>>target;
+//     int i = 0;
+//     int r = 4;
+//     int target;
+//     cin>>target;
 
-    while(i<=r){
-        int med = (i+r)/2;
+//     while(i<=r){
+//         int med = (i+r)/2;
 
-        if(arr[med] == target){
-            cout<<"Found";
-            return 0;
-            
-        }else if(arr[med] < target){
-            r = med + 1;
-        }else{
-            i = med - 1;
-        }
-    }   
-    cout<<"Not found";
-    return 0;
-}
+//         if(arr[med] == target){
+//             cout<<"Found";
+//             return 0;
+
+//         }else if(arr[med] < target){
+//             r = med + 1;
+//         }else{
+//             i = med - 1;
+//         }
+//     }   
+//     cout<<"Not found";
+//     return 0;
+// }
+
+
