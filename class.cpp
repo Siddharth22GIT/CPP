@@ -653,27 +653,27 @@
 // }
 
 
-#include <iostream>
-using namespace std;
+// #include <iostream>
+// using namespace std;
 
-void rev(int arr[], int l, int r) {
-    if (l >= r) return;
+// void rev(int arr[], int l, int r) {
+//     if (l >= r) return;
 
-    swap(arr[l], arr[r]);
-    rev(arr, l + 1, r - 1);
-}
+//     swap(arr[l], arr[r]);
+//     rev(arr, l + 1, r - 1);
+// }
 
-int main() {
-    int arr[] = {5, 3, 9, 2, 7, 0, 1};
-    int n = sizeof(arr) / sizeof(arr[0]);
-    int l = 0;
-    int r = n - 1; 
-    rev(arr, l, r);
+// int main() {
+//     int arr[] = {5, 3, 9, 2, 7, 0, 1};
+//     int n = sizeof(arr) / sizeof(arr[0]);
+//     int l = 0;
+//     int r = n - 1; 
+//     rev(arr, l, r);
 
-    for (int i = 0; i < n; i++) {
-        cout << arr[i] << " ";
-    }
-    cout << endl;
+//     for (int i = 0; i < n; i++) {
+//         cout << arr[i] << " ";
+//     }
+//     cout << endl;
 
-    return 0;
-}
+//     return 0;
+// }
