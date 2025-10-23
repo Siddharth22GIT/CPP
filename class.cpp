@@ -636,3 +636,44 @@
 // }
 
 
+//! RECURSION
+
+// #include<iostream>
+// using namespace std;
+
+// int fact(int n){
+//     if(n == 0)
+//     return 1;
+
+//     return fact(n-1)*n;
+// }
+// int main(){
+//     cout<<fact(4)<<endl;                  
+//     return 0;
+// }
+
+
+#include <iostream>
+using namespace std;
+
+void rev(int arr[], int l, int r) {
+    if (l >= r) return;
+
+    swap(arr[l], arr[r]);
+    rev(arr, l + 1, r - 1);
+}
+
+int main() {
+    int arr[] = {5, 3, 9, 2, 7, 0, 1};
+    int n = sizeof(arr) / sizeof(arr[0]);
+    int l = 0;
+    int r = n - 1; 
+    rev(arr, l, r);
+
+    for (int i = 0; i < n; i++) {
+        cout << arr[i] << " ";
+    }
+    cout << endl;
+
+    return 0;
+}
