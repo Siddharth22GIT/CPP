@@ -56,8 +56,6 @@
 //     return 0;
 // }
 
-
-
 //! SELECTION SORTING
 
 // #include <iostream>
@@ -86,7 +84,6 @@
 //     return 0;
 // }
 
-
 //! INSERTION SORT
 
 // #include <iostream>
@@ -101,7 +98,7 @@
 //         while (j > 0 && arr[j-1] > arr[j]) {
 //            swap(arr[j], arr[j-1]);
 //            j--;
-//         }   
+//         }
 //     }
 //     for(int i = 0; i<n; i++){
 //         cout<<arr[i]<<" ";
@@ -109,11 +106,10 @@
 //     return 0;
 // }
 
-
 //! BINARY SEARCH
 
-#include<iostream>
-using namespace std;
+// #include<iostream>
+// using namespace std;
 
 // int BinarySearch(int arr[], int n, int key){
 //     int start = 0;
@@ -135,3 +131,76 @@ using namespace std;
 //     return -1;
 // }
 
+//! BUBBLE SORT
+
+// #include <iostream>
+// using namespace std;
+
+// int main()
+// {
+//     int n = 5;
+//     int arr[n] = {5, 4, 3, 2, 1};
+
+//     for (int i = n - 1; i >= 0; i--)
+//     {
+//         for (int j = 0; j <= i - 1; j++)
+//         {
+//             if (arr[j] > arr[j + 1])
+//                 swap(arr[j], arr[j + 1]);
+//         }
+//     }
+//     for (int i = 0; i < n; i++)
+//     {
+//         cout << arr[i] << " ";
+//     }
+//     return 0;
+// }
+
+//! Optimized bubble sort
+
+// #include <iostream>
+// using namespace std;
+
+// int main()
+// {
+//     int n = 5;
+//     int arr[n] = {1, 2, 3, 4, 5};
+
+//     for (int i = n - 1; i >= 0; i--)
+//     {
+//         int swaps = 0;
+//         for (int j = 0; j <= i - 1; j++)
+//         {
+//             if (arr[j] > arr[j + 1])
+//             {
+//                 swap(arr[j], arr[j + 1]);
+//                 swaps++;
+//             }
+//         }
+//         if(swaps == 0) break;
+//     }
+//     for (int i = 0; i < n; i++)
+//     {
+//         cout << arr[i] << " ";
+//     }
+//     return 0;
+// }
+
+
+//! ROTATING AN ARRAY
+
+#include<iostream>
+using namespace std;
+
+int main(){
+int n = 6;
+int arr[n] = {1, 2 ,3 ,4 ,5, 6};
+
+int start = 0;
+int end = n - 1;
+
+
+
+
+return 0;
+}
