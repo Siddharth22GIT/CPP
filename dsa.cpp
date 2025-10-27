@@ -189,18 +189,20 @@
 
 //! ROTATING AN ARRAY
 
+//! Linked list 
+//? POINTERS
+
 #include<iostream>
 using namespace std;
 
 int main(){
-int n = 6;
-int arr[n] = {1, 2 ,3 ,4 ,5, 6};
+    int x = 20;
+    int *ptr = &x;
+    
+    cout<<"Address: "<<ptr<<endl;
+    cout<<"Value: "<<*ptr<<endl;
 
-int start = 0;
-int end = n - 1;
-
-
-
-
-return 0;
+    *ptr = 50;
+    cout<<"Changed Value: "<<*ptr<<endl;
+    return 0;
 }
