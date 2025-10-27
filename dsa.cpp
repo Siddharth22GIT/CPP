@@ -192,17 +192,47 @@
 //! Linked list 
 //? POINTERS
 
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int x = 20;
+//     int *ptr = &x;
+    
+//     cout<<"Address: "<<ptr<<endl;
+//     cout<<"Value: "<<*ptr<<endl;
+
+//     *ptr = 50;
+//     cout<<"Changed Value: "<<*ptr<<endl;
+//     return 0;
+// }
+
+
+//! Static and dynamic allocation of memory
+
 #include<iostream>
 using namespace std;
 
 int main(){
-    int x = 20;
-    int *ptr = &x;
-    
-    cout<<"Address: "<<ptr<<endl;
-    cout<<"Value: "<<*ptr<<endl;
 
-    *ptr = 50;
-    cout<<"Changed Value: "<<*ptr<<endl;
+//? Static
+    int a;
+    a = 10;
+    cout<<a<<endl;
+
+//? Dynamic   
+    int *ptr = new int;
+    *ptr = 30;
+    cout<<*ptr<<endl;
     return 0;
+
+//? Static array
+int arr[10];
+
+//? Dynamic array
+int n;
+cin>>n;
+int *ptr = new int[n];
+
+
 }
