@@ -210,29 +210,45 @@
 
 //! Static and dynamic allocation of memory
 
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+
+// //? Static
+//     int a;
+//     a = 10;
+//     cout<<a<<endl;
+
+// //? Dynamic   
+//     int *ptr = new int;
+//     *ptr = 30;
+//     cout<<*ptr<<endl;
+//     return 0;
+
+// //? Static array
+// int arr[10];
+
+// //? Dynamic array
+// int n;
+// cin>>n;
+// int *ptr = new int[n];
+// }
+
+
+//! NODE
+
 #include<iostream>
 using namespace std;
 
+struct Node{
+    int value;
+    Node *next;
+};
 int main(){
-
-//? Static
-    int a;
-    a = 10;
-    cout<<a<<endl;
-
-//? Dynamic   
-    int *ptr = new int;
-    *ptr = 30;
-    cout<<*ptr<<endl;
+    Node node1;
+    Node node2;
+    node1.next = &node2;
+    cout<<node1.next<<endl;
     return 0;
-
-//? Static array
-int arr[10];
-
-//? Dynamic array
-int n;
-cin>>n;
-int *ptr = new int[n];
-
-
 }
