@@ -188,7 +188,7 @@
 
 //! ROTATING AN ARRAY
 
-//! Linked list
+//! Linked list - A linear data structure whose elements(Nodes) are connected via pointers.
 //? POINTERS
 
 // #include<iostream>
@@ -249,3 +249,99 @@
 //     cout<<node1.next<<endl;
 //     return 0;
 // }
+
+
+//! NODE TRAVERSAL
+
+// #include <iostream>
+// using namespace std;
+// class Node
+// {
+// public:
+//     int val;
+//     Node *next;
+
+//     void lltraversal(Node *head){
+//     while(head != nullptr){
+//         cout<<head->val<<" ";
+//         head = head->next;
+//     }
+// }
+// };
+// int main()
+// {
+//     Node n1;
+//     Node n2;
+//     Node n3;
+
+//     Node *head = new Node;
+//     Node *second = new Node;
+//     Node *tail = new Node;
+    
+//     head = &n1;
+//     second = &n2;
+//     tail = &n3;
+
+//     head->val = 20;
+//     second->val = 30;
+//     tail->val = 40;
+
+//     head->next = second;
+//     second->next = tail;
+//     tail->next = NULL;
+
+//     head->lltraversal(head);
+// }
+
+
+//! DYNAMIC ALLOCATION OF LL
+
+#include<iostream>
+using namespace std;
+
+class Node{
+    public:
+    int val;
+    Node *next;
+};
+
+int main(){
+    // Node *head = new Node;
+    // Node *tail = new Node;
+
+    // head = tail = nullptr;
+
+    // for(int i = 0; i<5; i++){
+    //     Node *node = new Node;
+    //     cin>>node->val;
+
+    //     if(head == nullptr){
+    //         head = tail = node;
+    //     }
+    //     else{
+    //         tail->next = node;
+    //         tail = tail->next;
+    //     }
+    // }
+    // for(int i = 0; i<5;i++){
+    //     cout<<head->val<<" ";
+    //     head = head->next;
+    // }
+
+    // return 0;
+
+    Node *head = new Node;
+    Node *tail = head;
+
+    for(int i = 0; i<5; i++){
+        cin>>tail->val;
+        tail->next = new Node();
+        tail = tail->next;
+    }
+    while(head->next != nullptr){
+        cout<<head->val<<" ";
+        head = head->next;
+    }
+return 0;
+    
+}
