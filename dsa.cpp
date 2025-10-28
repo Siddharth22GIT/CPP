@@ -186,10 +186,9 @@
 //     return 0;
 // }
 
-
 //! ROTATING AN ARRAY
 
-//! Linked list 
+//! Linked list
 //? POINTERS
 
 // #include<iostream>
@@ -198,7 +197,7 @@
 // int main(){
 //     int x = 20;
 //     int *ptr = &x;
-    
+
 //     cout<<"Address: "<<ptr<<endl;
 //     cout<<"Value: "<<*ptr<<endl;
 
@@ -206,7 +205,6 @@
 //     cout<<"Changed Value: "<<*ptr<<endl;
 //     return 0;
 // }
-
 
 //! Static and dynamic allocation of memory
 
@@ -220,7 +218,7 @@
 //     a = 10;
 //     cout<<a<<endl;
 
-// //? Dynamic   
+// //? Dynamic
 //     int *ptr = new int;
 //     *ptr = 30;
 //     cout<<*ptr<<endl;
@@ -235,20 +233,117 @@
 // int *ptr = new int[n];
 // }
 
-
 //! NODE
 
-#include<iostream>
-using namespace std;
+// #include<iostream>
+// using namespace std;
 
-struct Node{
-    int value;
-    Node *next;
-};
-int main(){
-    Node node1;
-    Node node2;
-    node1.next = &node2;
-    cout<<node1.next<<endl;
-    return 0;
-}
+// struct Node{
+//     int value;
+//     Node *next;
+// };
+// int main(){
+//     Node node1;
+//     Node node2;
+//     node1.next = &node2;
+//     cout<<node1.next<<endl;
+//     return 0;
+// }
+
+//! Void Pointer
+
+// #include <iostream>
+// using namespace std;
+
+// int main()
+// {
+//     int x = 20;
+//     double y = 3.14519;
+
+//     void *ptr = &x;
+//     void *dec = &y;
+// //? You need to typecast the void pointer to the type of the variable whose address it's storing.
+
+//     cout << *(int *)ptr << endl;
+//     cout << *(double *)dec << endl;
+//     return 0;
+// }
+
+
+//! Pointer Arithmetic
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int arr[5] = {1,2,3,4,5};
+//     int *ptr = arr;
+//     cout<<*ptr<<endl;
+//     ptr++;
+//     cout<<*ptr<<endl;
+//     cout<<*(ptr+2)<<endl;
+    
+//     return 0;
+// }
+
+
+//? REVERSING AN ARRAY USING POINTERS
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int arr[5] = {1,2,3,4,5};
+    
+//     int *ptr = arr;
+//     int add = 4;
+
+//     for(int i = 0; i < 5; i++){
+//         cout<<*(ptr + add)<<" ";
+//         add--; 
+//     }
+//     return 0;
+// }   
+
+
+//? CHANGING THE VALUE OF A VARIABLE USING POINTERS
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int x = 10;
+    
+//     int *ptr1 = &x;
+//     int **ptr2 = &ptr1;
+
+//     **ptr2 = 30;
+//     cout<<**ptr2;
+//     return 0;
+// }
+
+
+//! Class containing pointer
+
+// #include<iostream>
+// using namespace std;
+
+// class Car{
+//     string br;
+//     string *brand = &br;
+//     public:
+//     Car(string b_n){
+//         cout<<"Running constructor"<<endl;
+//         brand = &b_n;
+//     }
+
+//     void display(){
+//         cout<<*brand<<endl;
+//     }
+// };
+
+// int main(){
+//    Car c("Koiensegg");
+//    c.display();                     
+//     return 0;
+// }
