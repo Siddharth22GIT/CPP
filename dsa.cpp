@@ -250,7 +250,6 @@
 //     return 0;
 // }
 
-
 //! NODE TRAVERSAL
 
 // #include <iostream>
@@ -277,7 +276,7 @@
 //     Node *head = new Node;
 //     Node *second = new Node;
 //     Node *tail = new Node;
-    
+
 //     head = &n1;
 //     second = &n2;
 //     tail = &n3;
@@ -293,7 +292,6 @@
 //     head->lltraversal(head);
 // }
 
-
 //! DYNAMIC ALLOCATION OF LL
 
 // #include<iostream>
@@ -306,32 +304,31 @@
 // };
 
 // int main(){
-    // Node *head = new Node;
-    // Node *tail = new Node;
+// Node *head = new Node;
+// Node *tail = new Node;
 
-    // head = tail = nullptr;
+// head = tail = nullptr;
 
-    // for(int i = 0; i<5; i++){
-    //     Node *node = new Node;
-    //     cin>>node->val;
+// for(int i = 0; i<5; i++){
+//     Node *node = new Node;
+//     cin>>node->val;
 
-    //     if(head == nullptr){
-    //         head = tail = node;
-    //     }
-    //     else{
-    //         tail->next = node;
-    //         tail = tail->next;
-    //     }
-    // }
-    // for(int i = 0; i<5;i++){
-    //     cout<<head->val<<" ";
-    //     head = head->next;
-    // }
+//     if(head == nullptr){
+//         head = tail = node;
+//     }
+//     else{
+//         tail->next = node;
+//         tail = tail->next;
+//     }
+// }
+// for(int i = 0; i<5;i++){
+//     cout<<head->val<<" ";
+//     head = head->next;
+// }
 
-    // return 0;
+// return 0;
 
-
-    //? OR SECOND SOLUTION 
+//? OR SECOND SOLUTION
 
 //     Node *head = new Node;
 //     Node *tail = head;
@@ -346,7 +343,124 @@
 //         head = head->next;
 //     }
 // return 0;
-    
+
+// }
+
+//! Classic Algorithm - Hare and tortoise algorithm
+//? How to detect a cycle in linked list
+
+// #include <iostream>
+// using namespace std;
+// class Node
+// {
+//     int data;
+//     Node *next;
+//     bool isCycle(Node *head)
+//     {
+//         Node *hare = head;
+//         Node *tortoise = head;
+
+//         while (hare != nullptr && hare->next != nullptr)
+//         {
+//             hare = hare->next->next;
+//             tortoise = tortoise->next;
+//             if (hare == tortoise)
+//                 return true;
+//         }
+//         return false;
+//     }
+// };
+// int main()
+// {
+//     Node *head = new Node();
+//     Node *second = new Node();
+//     Node *tail = new Node();
+
+//     return 0;
+// }
+
+//! Inserting a node in middle of the linked list
+
+// #include <iostream>
+// using namespace std;
+// class Node
+// {
+// public:
+//     int data;
+//     Node *next;
+// };
+// void insertAtMiddle(Node *head, Node *target, int value)
+// {
+//     Node *newNode = new Node;
+//     newNode->data = value;
+//     newNode->next = target->next;
+//     target->next = newNode;
+// }
+
+// int main()
+// {
+//     Node *head = new Node();
+//     Node *second = new Node();
+//     Node *tail = new Node();
+
+//     head->data = 10;
+//     second->data = 20;
+//     tail->data = 40;
+
+//     head->next = second;
+//     second->next = tail;
+//     tail->next = NULL;
+
+//     insertAtMiddle(head, second, 30);
+//     for (int i = 0; i < 5; i++)
+//     {
+//         cout << head->data << " ";
+//         head = head->next;
+//     }
+//     return 0;
+// }
+
+//! Deletion from the beginning;
+
+// #include <iostream>
+// using namespace std;
+// class Node
+// {
+// public:
+//     int value;
+//     Node *next;
+// };
+
+// Node *deletefrombeginning(Node *head)
+// {
+//     Node *temp = head->next;
+//     head->next = NULL;
+//     delete head;
+//     return temp;
+// }
+
+// int main()
+// {
+//     Node *head = new Node();
+//     Node *second = new Node();
+//     Node *tail = new Node();
+
+//     head->value = 10;
+//     second->value = 20;
+//     tail->value = 40;
+
+//     head->next = second;
+//     second->next = tail;
+//     tail->next = NULL;
+
+//     deletefrombeginning(head);
+
+//     for (int i = 0; i < 5; i++)
+//     {
+//         cout << head->value << " ";
+//         head = head->next;
+//     }
+//     return 0;
 // }
 
 
