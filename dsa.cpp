@@ -296,16 +296,16 @@
 
 //! DYNAMIC ALLOCATION OF LL
 
-#include<iostream>
-using namespace std;
+// #include<iostream>
+// using namespace std;
 
-class Node{
-    public:
-    int val;
-    Node *next;
-};
+// class Node{
+//     public:
+//     int val;
+//     Node *next;
+// };
 
-int main(){
+// int main(){
     // Node *head = new Node;
     // Node *tail = new Node;
 
@@ -330,18 +330,23 @@ int main(){
 
     // return 0;
 
-    Node *head = new Node;
-    Node *tail = head;
 
-    for(int i = 0; i<5; i++){
-        cin>>tail->val;
-        tail->next = new Node();
-        tail = tail->next;
-    }
-    while(head->next != nullptr){
-        cout<<head->val<<" ";
-        head = head->next;
-    }
-return 0;
+    //? OR SECOND SOLUTION 
+
+//     Node *head = new Node;
+//     Node *tail = head;
+
+//     for(int i = 0; i<5; i++){
+//         cin>>tail->val;
+//         tail->next = new Node();
+//         tail = tail->next;
+//     }
+//     while(head->next != nullptr){
+//         cout<<head->val<<" ";
+//         head = head->next;
+//     }
+// return 0;
     
-}
+// }
+
+

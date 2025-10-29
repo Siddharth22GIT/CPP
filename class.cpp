@@ -600,7 +600,6 @@
 //     return 0;
 // }
 
-
 //! DATA HIDING USING FRIEND
 
 // #include <iostream>
@@ -618,7 +617,7 @@
 //         age = a;
 //         marks = m;
 //     }
-    
+
 //     friend void display(Student s);
 // };
 
@@ -635,7 +634,6 @@
 //     return 0;
 // }
 
-
 //! RECURSION
 
 // #include<iostream>
@@ -648,10 +646,9 @@
 //     return fact(n-1)*n;
 // }
 // int main(){
-//     cout<<fact(4)<<endl;                  
+//     cout<<fact(4)<<endl;
 //     return 0;
 // }
-
 
 // #include <iostream>
 // using namespace std;
@@ -667,7 +664,7 @@
 //     int arr[] = {5, 3, 9, 2, 7, 0, 1};
 //     int n = sizeof(arr) / sizeof(arr[0]);
 //     int l = 0;
-//     int r = n - 1; 
+//     int r = n - 1;
 //     rev(arr, l, r);
 
 //     for (int i = 0; i < n; i++) {
@@ -677,7 +674,6 @@
 
 //     return 0;
 // }
-
 
 // #include<iostream>
 // using namespace std;
@@ -692,8 +688,6 @@
 // int main(){
 //     print1ton(10);
 // }
-
-
 
 //! Void Pointer
 
@@ -714,7 +708,6 @@
 //     return 0;
 // }
 
-
 //! Pointer Arithmetic
 
 // #include<iostream>
@@ -727,10 +720,9 @@
 //     ptr++;
 //     cout<<*ptr<<endl;
 //     cout<<*(ptr+2)<<endl;
-    
+
 //     return 0;
 // }
-
 
 //? REVERSING AN ARRAY USING POINTERS
 
@@ -739,17 +731,16 @@
 
 // int main(){
 //     int arr[5] = {1,2,3,4,5};
-    
+
 //     int *ptr = arr;
 //     int add = 4;
 
 //     for(int i = 0; i < 5; i++){
 //         cout<<*(ptr + add)<<" ";
-//         add--; 
+//         add--;
 //     }
 //     return 0;
-// }   
-
+// }
 
 //? CHANGING THE VALUE OF A VARIABLE USING POINTERS
 
@@ -758,7 +749,7 @@
 
 // int main(){
 //     int x = 10;
-    
+
 //     int *ptr1 = &x;
 //     int **ptr2 = &ptr1;
 
@@ -766,7 +757,6 @@
 //     cout<<**ptr2;
 //     return 0;
 // }
-
 
 //! Class containing pointer
 
@@ -789,7 +779,108 @@
 
 // int main(){
 //    Car c("Koiensegg");
-//    c.display();                     
+//    c.display();
+//     return 0;
+// }
+
+//! First and last occurence of an element of a sorted array
+//? Using Binary Search
+
+// #include <iostream>
+// using namespace std;
+
+// int main()
+// {
+//     int n = 7;
+//     int arr[n] = {1, 2, 3, 3, 3, 4, 5};
+//     int start = 0;
+//     int end = n - 1;
+
+//     int target;
+//     cin >> target;
+
+//     while (start <= end)
+//     {
+//         int mid = (start + end) / 2;
+
+//         if (arr[mid] >= target)
+//             end = mid - 1;
+//         else
+//             start = mid + 1;
+//     }
+//     cout << "F.O: " << start<<endl;
+//     start = 0;
+//     end = n - 1;
+//     while (start <= end)
+//     {
+//         int mid = (start + end) / 2;
+//         if (arr[mid] <= target)
+//         {
+//             start = mid + 1;
+//         }
+//         else
+//         {
+//             end = mid - 1;
+//         }
+//     }
+//     cout << "L.O: " << end;
+//     return 0;
+// }
+
+
+//! Destructor
+
+// #include <iostream>
+// using namespace std;
+// class Student
+// {
+//     string *name;
+// public:
+//     Student(string n)
+//     {
+//         cout << "Running constructor"<<endl;
+//         name = new string;
+//         *name = n;
+//     }
+//     void display()
+//     {
+//         cout << *name<<endl;
+//     }
+
+//     ~ Student(){
+//         cout<<"Running destructor"<<endl;
+//         delete name;    
+//     }
+// };
+// int main()
+// {
+//     Student s("Abhishek");
+//     s.display();
+//     return 0;
+// }
+
+//! This keyword
+
+// #include<iostream>
+// using namespace std;
+// class Student{
+//     string name;
+//     int marks;
+
+//     public:
+//     Student(string name, int marks){
+//         this->name = name;
+//         this->marks = marks;
+//     }
+
+//     void display(){
+//         cout<<name<<endl;
+//         cout<<marks;
+//     }
+// };
+// int main(){
+//     Student s("Steve", 77);      
+//     s.display();            
 //     return 0;
 // }
 
