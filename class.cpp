@@ -953,23 +953,22 @@
 
 //! STL String class
 
-#include <iostream>
-using namespace std;
+// #include <iostream>
+// using namespace std;
 
-int main()
-{
-    string a = "abc";
-    string b = "def";
+// int main()
+// {
+//     string a = "abc";
+//     string b = "def";
 
-    cout << a.length() << endl;
-    cout << a.append(b) << endl;
-    cout << a.erase(1, 2)<<endl;
-    cout<<a.find("ef")<<endl;
-    cout<<a.find("fa")<<endl; //! Returns npos
+//     cout << a.length() << endl;
+//     cout << a.append(b) << endl;
+//     cout << a.erase(1, 2)<<endl;
+//     cout<<a.find("ef")<<endl;
+//     cout<<a.find("fa")<<endl; //! Returns npos
 
-    return 0;
-}
-
+//     return 0;
+// }
 
 //? Write a code to print whether a substring is present in a string or not
 
@@ -977,23 +976,64 @@ int main()
 // using namespace std;
 
 // int main(){
-    // string a = "abcdef";
-    // string sub;
-    // cin>>sub;
-    // if(a.find(sub) >= 0 && a.find(sub) <= a.length())
-    // cout<<"Found at index "<<a.find(sub)<<endl;
-    // else cout<<"Not found";
-    // return 0;
+// string a = "abcdef";
+// string sub;
+// cin>>sub;
+// if(a.find(sub) >= 0 && a.find(sub) <= a.length())
+// cout<<"Found at index "<<a.find(sub)<<endl;
+// else cout<<"Not found";
+// return 0;
 
-    //! OR
+//! OR
 
-    // string a = "abcdef";
-    // string sub = "xyz";
-    // if(a.find(sub) == string::npos)
-    // cout<<"Not found!"<<endl;
-    // else 
-    // cout<<"Found at index: "<<a.find(sub)<<endl;
-    // return 0;
+// string a = "abcdef";
+// string sub = "xyz";
+// if(a.find(sub) == string::npos)
+// cout<<"Not found!"<<endl;
+// else
+// cout<<"Found at index: "<<a.find(sub)<<endl;
+// return 0;
 // }
 
+//? Find the transpose of an array
+
+// #include <iostream>
+// #include <algorithm>
+// using namespace std;
+
+// int main()
+// {
+//     int arr[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
+//     for (int i = 0; i < 3; i++)
+//     {
+//         for (int j = 0; j < 3; j++)
+//         {
+//             if (i == j)
+//                 arr[i][j] = arr[i][j];
+//             else if (i < j)
+//                 swap(arr[i][j], arr[j][i]);
+//             // cout<<arr[i][j]<<" ";
+//         }
+//         // cout<<endl;
+//     }
+
+//     int left = 0;
+//     int right = 3;
+
+//     for (int i = 0; i < 3; i++)
+//     {
+//         reverse(arr[i], arr[i] + 3);
+//     }
+
+//     for (int i = 0; i < 3; i++)
+//     {
+//         for (int j = 0; j < 3; j++)
+//         {
+//             cout << arr[i][j] << " ";
+//         }
+//         cout << endl;
+//     }
+
+//     return 0;
+// }
 
