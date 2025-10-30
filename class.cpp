@@ -827,7 +827,6 @@
 //     return 0;
 // }
 
-
 //! Destructor
 
 // #include <iostream>
@@ -849,7 +848,7 @@
 
 //     ~ Student(){
 //         cout<<"Running destructor"<<endl;
-//         delete name;    
+//         delete name;
 //     }
 // };
 // int main()
@@ -879,8 +878,78 @@
 //     }
 // };
 // int main(){
-//     Student s("Steve", 77);      
-//     s.display();            
+//     Student s("Steve", 77);
+//     s.display();
+//     return 0;
+// }
+
+//! Array of objects
+
+// #include<iostream>
+// using namespace std;
+// class Student{
+//     int marks;
+//     int age;
+
+//     public:
+//     void getData(){
+//         cout<<"Enter marks and age"<<endl;
+//         cin>>marks>>age;
+//     }
+// void printData(){
+//     cout<<"Marks: "<<marks<<" Age: "<<age<<endl;
+// }
+// };
+// int main(){
+//     Student s[2];
+//     for(int i = 0; i<2; i++){
+//         s[i].getData();
+//     }
+//     for(int i = 0; i<2; i++){
+//         s[i].printData();
+//     }
+//     return 0;
+// }
+
+
+//? Take empoyee salary and employee Ids and then print the employee ID of the employee with the maximum salary
+
+
+// #include <iostream>
+// using namespace std;
+// class Employee
+// {
+//     public:
+//     int empid;
+//     int salary;
+
+//     void getData()
+//     {
+//         cout << "Enter salary and empid" << endl;
+//         cin >> salary >> empid;
+//     }
+//     int getSalary(){
+//         return salary;
+//     }
+//     int getEmpID(){
+//         return empid;
+//     }
+// };
+// int main()
+// {
+//     Employee s[3];
+//     for (int i = 0; i < 3; i++)
+//     {
+//         s[i].getData();
+//     }
+//      Employee max = s[0];
+//     for (int i = 0; i < 3; i++)
+//     {
+//          if(s[i].getSalary()>max.getSalary()){
+//             max = s[i];
+//          }  
+//     }
+//     cout<<"Maximum salary is of employee id: "<<max.getEmpID()<<endl;
 //     return 0;
 // }
 
