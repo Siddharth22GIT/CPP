@@ -911,9 +911,7 @@
 //     return 0;
 // }
 
-
 //? Take empoyee salary and employee Ids and then print the employee ID of the employee with the maximum salary
-
 
 // #include <iostream>
 // using namespace std;
@@ -947,10 +945,55 @@
 //     {
 //          if(s[i].getSalary()>max.getSalary()){
 //             max = s[i];
-//          }  
+//          }
 //     }
 //     cout<<"Maximum salary is of employee id: "<<max.getEmpID()<<endl;
 //     return 0;
+// }
+
+//! STL String class
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    string a = "abc";
+    string b = "def";
+
+    cout << a.length() << endl;
+    cout << a.append(b) << endl;
+    cout << a.erase(1, 2)<<endl;
+    cout<<a.find("ef")<<endl;
+    cout<<a.find("fa")<<endl; //! Returns npos
+
+    return 0;
+}
+
+
+//? Write a code to print whether a substring is present in a string or not
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+    // string a = "abcdef";
+    // string sub;
+    // cin>>sub;
+    // if(a.find(sub) >= 0 && a.find(sub) <= a.length())
+    // cout<<"Found at index "<<a.find(sub)<<endl;
+    // else cout<<"Not found";
+    // return 0;
+
+    //! OR
+
+    // string a = "abcdef";
+    // string sub = "xyz";
+    // if(a.find(sub) == string::npos)
+    // cout<<"Not found!"<<endl;
+    // else 
+    // cout<<"Found at index: "<<a.find(sub)<<endl;
+    // return 0;
 // }
 
 
