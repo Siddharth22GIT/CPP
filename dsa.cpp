@@ -464,3 +464,59 @@
 // }
 
 
+//! Deletion at the end
+
+// #include <iostream>
+// using namespace std;
+// class Node
+// {
+// public:
+//     int value;
+//     Node *next;
+// };
+// Node *deletefromend(Node *head){
+//     if(head == NULL) return NULL;
+//     if(head->next == NULL){
+//         delete head;
+//         return NULL;
+//     }
+//     Node *dummy = new Node;
+//     Node *temp = head;
+//     dummy->next = head;
+    
+//     while(temp->next != NULL){
+//         temp = temp->next;
+//         dummy = dummy->next;
+//     }
+//     dummy->next = nullptr;
+//     delete temp;
+//     return head;
+// }
+
+// int main()
+// {   
+//     Node *head = new Node;
+//     Node *second = new Node;
+//     Node *tail = new Node;
+
+//     head->next = second;
+//     second->next = tail;
+//     tail->next = NULL;
+
+//     head->value = 10;
+//     second->value = 20;
+//     tail->value = 30;
+
+//     for(int i = 0; i<3; i++){
+//         cout<<head->value<<endl;
+//         head = head->next;
+//     }
+//     deletefromend(head);
+    
+//     for(int i = 0; i<3; i++){
+//         cout<<head->value<<endl;
+//         head = head->next;
+//     }
+//     return 0;
+// }
+

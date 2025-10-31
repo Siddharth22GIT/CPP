@@ -995,7 +995,7 @@
 // return 0;
 // }
 
-//? Find the transpose of an array
+//? Find the transpose of an array (Rotation of a 2D array)
 
 // #include <iostream>
 // #include <algorithm>
@@ -1012,9 +1012,9 @@
 //                 arr[i][j] = arr[i][j];
 //             else if (i < j)
 //                 swap(arr[i][j], arr[j][i]);
-//             // cout<<arr[i][j]<<" ";
+            // cout<<arr[i][j]<<" ";
 //         }
-//         // cout<<endl;
+        // cout<<endl;
 //     }
 
 //     int left = 0;
