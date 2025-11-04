@@ -523,68 +523,135 @@
 //! Deletion of a target value node
 
 
+// #include<iostream>
+// using namespace std;
+// class Node{
+//   public:
+//     int value;
+//     Node *next;
+
+//     Node(int d){
+//         this->value = d;
+//     }
+// };
+
+//  void deleteNode(Node *&head, int position){
+//     if(position == 1){
+//         Node *temp = head;
+//         head = head->next;
+//         temp->next = NULL;
+//         delete temp;
+//     }
+//     else{
+//         Node *current = head;
+//         Node *prev = NULL;
+
+//         int count = 1;
+//         while(count < position){
+//             prev = current;
+//             current = current->next;
+//             count++;
+//         }
+//         if(current->next == NULL){
+//             prev->next = current->next;
+//             delete current;
+//         }else{
+//             prev->next = current->next;
+//             current->next = NULL;
+//             delete current;
+//         }
+//     }
+// }
+// void Print(Node * head){
+//     while(head->next != NULL){
+//         cout<<head->value<<" ";
+//         head = head->next;
+//     }
+//     cout<<endl;
+// }
+// int main(){
+//     Node *head = new Node(10);
+//     Node *node2 = new Node(20);
+//     Node *node3 = new Node(30);
+//     Node *node4 = new Node(40);
+//     Node *tail = new Node(50);     
+    
+//     head->next = node2;
+//     node2->next = node3;
+//     node3->next = node4;
+//     node4->next = tail;
+//     tail->next = NULL;
+    
+//     Print(head);
+//     deleteNode(head, 2);
+//     Print(head);
+//     return 0;
+// }
+
+
+//? When we dont have the head
+
+//  #include<iostream>
+// using namespace std;
+// class Node{
+//   public:
+//     int value;
+//     Node *next;
+
+//     Node(int d){
+//         this->value = d;
+//     }
+// };
+
+// void deleteNode(Node * target){
+//     Node *temp = new Node(30);
+//     target->next = temp->next;
+//     target->value = temp->value;
+//     temp->next = NULL;
+//     delete temp;
+// }
+
+
+//! Reversing a linked list
+
 #include<iostream>
 using namespace std;
 class Node{
-  public:
+    public:
     int value;
     Node *next;
 
-    Node(int d){
+    Node (int d){
         this->value = d;
     }
 };
 
- void deleteNode(Node *&head, int position){
-    if(position == 1){
-        Node *temp = head;
-        head = head->next;
-        temp->next = NULL;
-        delete temp;
-    }
-    else{
-        Node *current = head;
-        Node *prev = NULL;
+void rev(Node* head) {
+      Node* prev = NULL;
+    Node* current = head;
+    Node* next = NULL;
 
-        int count = 1;
-        while(count < position){
-            prev = current;
-            current = current->next;
-            count++;
-        }
-        if(current->next == NULL){
-            prev->next = current->next;
-            delete current;
-        }else{
-            prev->next = current->next;
-            current->next = NULL;
-            delete current;
-        }
+    while (current != NULL) {
+        next = current->next;   // store next
+        current->next = prev;   // reverse link
+        prev = current;         // move prev forward
+        current = next;         // move current forward
     }
+    head = prev;  // new head
 }
-void Print(Node * head){
-    while(head->next != NULL){
-        cout<<head->value<<" ";
-        head = head->next;
-    }
-    cout<<endl;
-}
+
+
 int main(){
     Node *head = new Node(10);
     Node *node2 = new Node(20);
     Node *node3 = new Node(30);
-    Node *node4 = new Node(40);
-    Node *tail = new Node(50);     
+    Node *tail = new Node(40);
     
     head->next = node2;
     node2->next = node3;
-    node3->next = node4;
-    node4->next = tail;
+    node3->next = tail;
     tail->next = NULL;
-    
 
-    Print(head);
-    deleteNode(head, 2);
-    Print(head);
+    rev(head);
     return 0;
 }
