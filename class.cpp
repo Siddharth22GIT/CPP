@@ -1057,3 +1057,24 @@
 //     cout<<b1->*ptr;
 //     return 0;
 // }
+
+
+//! MANAGER FUNCTIONS
+
+#include<iostream>
+using namespace std;
+class Car{
+    int speed;
+    public:
+    Car(){
+        speed = 0;
+    }   
+    void showSpeed(){
+        cout<<speed<<endl;
+    } 
+};
+int main(){
+    Car c;
+    c.showSpeed();                    
+    return 0;
+}

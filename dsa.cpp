@@ -614,44 +614,83 @@
 
 //! Reversing a linked list
 
+// #include <iostream>
+// using namespace std;
+
+// class Node {
+// public:
+//     int value;
+//     Node* next;
+
+//     Node(int d) {
+//         this->value = d;
+//         this->next = NULL;
+//     }
+// };
+// // Function to reverse the list and return new head
+// Node* rev(Node* head) {
+//     Node* prev = NULL;
+//     Node* current = head;
+//     Node* next = NULL;
+
+//     while (current != NULL) {
+//         next = current->next;   // store next
+//         current->next = prev;   // reverse link
+//         prev = current;         // move prev forward
+//         current = next;         // move current forward
+//     }
+//     return prev;  // new head
+// }
+
+// // Function to print the list
+// void printList(Node* head) {
+//     Node* temp = head;
+//     while (temp != NULL) {
+//         cout << temp->value << " ";
+//         temp = temp->next;
+//     }
+//     cout << endl;
+// }
+
+// int main() {
+//     Node* head = new Node(10);
+//     Node* node2 = new Node(20);
+//     Node* node3 = new Node(30);
+//     Node* tail = new Node(40);
+
+//     head->next = node2;
+//     node2->next = node3;
+//     node3->next = tail;
+//     tail->next = NULL;
+
+//     cout << "Original list: ";
+//     printList(head);
+
+//     head = rev(head);  // update head with new head
+
+//     cout << "Reversed list: ";
+//     printList(head);
+
+//     return 0;
+// }
+
+
+//! DOUBLE LINKED LIST
+
 #include<iostream>
 using namespace std;
 class Node{
-    public:
-    int value;
+   public:
+    int data;
     Node *next;
-
-    Node (int d){
-        this->value = d;
-    }
+    Node *prev;
+Node(int d){
+    this->data = d;
+    next = NULL;
+    prev = NULL;
+}  
 };
-
-void rev(Node* head) {
-      Node* prev = NULL;
-    Node* current = head;
-    Node* next = NULL;
-
-    while (current != NULL) {
-        next = current->next;   // store next
-        current->next = prev;   // reverse link
-        prev = current;         // move prev forward
-        current = next;         // move current forward
-    }
-    head = prev;  // new head
-}
-
-
 int main(){
-    Node *head = new Node(10);
-    Node *node2 = new Node(20);
-    Node *node3 = new Node(30);
-    Node *tail = new Node(40);
-    
-    head->next = node2;
-    node2->next = node3;
-    node3->next = tail;
-    tail->next = NULL;
-
-    rev(head);
+                        
     return 0;
 }
