@@ -1061,20 +1061,57 @@
 
 //! MANAGER FUNCTIONS
 
-#include<iostream>
-using namespace std;
-class Car{
-    int speed;
-    public:
-    Car(){
-        speed = 0;
-    }   
-    void showSpeed(){
-        cout<<speed<<endl;
-    } 
-};
-int main(){
-    Car c;
-    c.showSpeed();                    
-    return 0;
-}
+// #include<iostream>
+// using namespace std;
+// class Car{
+//     int speed;
+//     public:
+//     Car(){
+//         speed = 0;
+//     }   
+//     void showSpeed(){
+//         cout<<speed<<endl;
+//     } 
+// };
+// int main(){
+//     Car c;
+//     c.showSpeed();                    
+//     return 0;
+// }
+
+
+//! Destructor
+
+// #include<iostream>
+// using namespace std;
+// class Student{
+//         string name;
+//         int marks;
+//         public:
+//         Student(string n, int m){
+//                 name = n;
+//                 marks = m;
+//                 cout<<"Constructor called for "<<name<<endl;
+//         }
+
+//         ~Student(){
+//                 cout<<"Destructor called for "<<name<<endl;
+//         }
+
+//         void showDetails(){
+//                 cout<<"Name: "<<name<<endl;
+//                 cout<<"marks: "<<marks<<endl;
+
+//         }};
+// int main(){
+//     Student s1("Amit", 99);                    
+//     Student s2("Shubh", 98);                    
+//     Student s3("Vijay", 90);    
+//     s1.showDetails();
+//     s2.showDetails();
+//     s3.showDetails();
+    
+//     return 0;
+// }
+
+
