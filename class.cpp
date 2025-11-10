@@ -1115,3 +1115,46 @@
 // }
 
 
+
+//? Constructor & Destructor practise problem
+
+#include<iostream>
+using namespace std;
+class BankAccount{
+        string name;
+        int accountNumber;
+        double balance;
+        public:
+
+        BankAccount(){
+                name = 'Unknown';
+                balance = 0.0;
+                accountNumber = 0;
+                cout<<"Default constructor called for "<<name<<endl;
+        }
+        BankAccount(string n, int no, double bal){
+                name = n;
+                accountNumber = no;
+                balance = bal;
+        }
+        BankAccount(const BankAccount &b){
+                name = b.name;
+                accountNumber = b.accountNumber;
+                balance = b.balance;
+        }
+        void showDetails(){
+                cout<<"Name: "<<name<<endl;
+                cout<<"Account Number: "<<accountNumber<<endl;
+                cout<<"Balance: "<<balance<<endl;
+        }
+        ~BankAccount(){
+                cout<<"Account closed for "<<name<<endl;
+        }
+};
+int main(){
+    BankAccount b1("Vijay", 12345, 1000);  
+    BankAccount b2(b1);
+    b1.showDetails();
+    b2.showDetails();             
+    return 0;
+}

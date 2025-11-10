@@ -675,22 +675,102 @@
 // }
 
 
-//! DOUBLE LINKED LIST
+//! DOUBLY LINKED LIST
+
+// #include<iostream>
+// using namespace std;
+// class Node{
+//    public:
+//     int data;
+//     Node *next;
+//     Node *prev;
+// Node(int d){
+//     this->data = d;
+//     next = NULL;
+//     prev = NULL;
+// }  
+// };
+// int main(){
+                        
+//     return 0;
+// }
+
+
+
+//! STACK AND QUEUE
 
 #include<iostream>
 using namespace std;
-class Node{
-   public:
-    int data;
-    Node *next;
-    Node *prev;
-Node(int d){
-    this->data = d;
-    next = NULL;
-    prev = NULL;
-}  
+
+class Stack{
+    int top;
+    int arr[100];
+public:
+    //? Constructor
+    Stack(){
+        top = -1;
+    }
+    
+    //? Push method
+    void push(int x){
+        if(top == 4){
+            cout<<"stack overflow ";
+            return;
+        }
+        top++;
+        arr[top] = x;
+    }
+
+    //? Pop method
+
+    void pop(){
+        if(top == -1){
+            cout<<"stack underflow ";
+            return;
+        }
+        top--;
+    }
+
+    //? Peek method
+    int peek(){
+        if(top == -1){
+            cout<<"stack is empty ";
+            return -1;
+        }
+        return arr[top];
+    }
+
+
+    //? Is-Empty
+    bool is_empty(){
+        if(top == -1){
+            return true;
+        }else{
+            return false;
+        }
+    }
+
+    //? Display the elements
+    void display(){
+        for(int i = 0; i<=top; i++){
+            cout<<arr[i]<<" ";
+        }
+        cout<<endl;
+    }
+
+
 };
+
 int main(){
-                        
+    Stack st;
+    st.push(1);
+    st.push(2);
+    st.display();
+    st.pop();
+    st.display();                    
+    st.pop();
+    st.display();
+    st.pop();                    
+    if(st.is_empty()) cout<<"stack is empty";
     return 0;
 }
