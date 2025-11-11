@@ -1118,43 +1118,151 @@
 
 //? Constructor & Destructor practise problem
 
-#include<iostream>
-using namespace std;
-class BankAccount{
-        string name;
-        int accountNumber;
-        double balance;
-        public:
+// #include<iostream>
+// using namespace std;
+// class BankAccount{
+//         string name;
+//         int accountNumber;
+//         double balance;
+//         public:
 
-        BankAccount(){
-                name = 'Unknown';
-                balance = 0.0;
-                accountNumber = 0;
-                cout<<"Default constructor called for "<<name<<endl;
-        }
-        BankAccount(string n, int no, double bal){
-                name = n;
-                accountNumber = no;
-                balance = bal;
-        }
-        BankAccount(const BankAccount &b){
-                name = b.name;
-                accountNumber = b.accountNumber;
-                balance = b.balance;
-        }
-        void showDetails(){
-                cout<<"Name: "<<name<<endl;
-                cout<<"Account Number: "<<accountNumber<<endl;
-                cout<<"Balance: "<<balance<<endl;
-        }
-        ~BankAccount(){
-                cout<<"Account closed for "<<name<<endl;
-        }
-};
+//         BankAccount(){
+//                 name = 'Unknown';
+//                 balance = 0.0;
+//                 accountNumber = 0;
+//                 cout<<"Default constructor called for "<<name<<endl;
+//         }
+//         BankAccount(string n, int no, double bal){
+//                 name = n;
+//                 accountNumber = no;
+//                 balance = bal;
+//         }
+//         BankAccount(const BankAccount &b){
+//                 name = b.name;
+//                 accountNumber = b.accountNumber;
+//                 balance = b.balance;
+//         }
+//         void showDetails(){
+//                 cout<<"Name: "<<name<<endl;
+//                 cout<<"Account Number: "<<accountNumber<<endl;
+//                 cout<<"Balance: "<<balance<<endl;
+//         }
+//         ~BankAccount(){
+//                 cout<<"Account closed for "<<name<<endl;
+//         }
+// };
+// int main(){
+//     BankAccount b1("Vijay", 12345, 1000);  
+//     BankAccount b2(b1);
+//     b1.showDetails();
+//     b2.showDetails();             
+//     return 0;
+// }
+
+
+//! FILE HANDLING IN CPP
+
+
+//? FOR WRITING
+// #include<iostream>
+// #include<fstream>
+// using namespace std;
+
+// int main(){
+//     ofstream name("file.txt");
+//     name<<"Hello!"<<endl;
+//     name<<"Are you coding?"<<endl;
+//     name.close();
+//     cout<<"File updated successfully!"<<endl;                    
+//     return 0;
+// }
+
+
+//? FOR READING
+// #include<iostream>
+// #include<fstream>
+// using namespace std;
+
+// int main(){
+//     ifstream name("file.txt");
+//     if(!name){
+//         cout<<"File not found!"<<endl;
+//         return 0;
+//     } 
+//     string line;
+//     cout<<"Data in the file is: "<<endl;
+//     while(getline(name, line)){
+//         cout<<line<<endl;
+//     }     
+//     name.close();              
+//     return 0;
+// }
+
+
+
+//! Question: Count the number of lines in a file
+
+// #include<iostream>
+// #include<fstream>
+// using namespace std;
+
+// int main(){
+//     ifstream file("sample.txt");
+//     int count = 0;
+//     string line;
+//     while(getline(file,line)){
+//         count++;
+//     }   
+//     cout<<"Number of lines are: "<<count<<endl;
+
+//     return 0;
+// }
+
+
+
+//! Question: Copy the content of one file into another
+
+// #include<iostream>
+// #include<fstream>
+// using namespace std;
+
+// int main(){
+//     ifstream name("sample.txt");
+//     ofstream file("file.txt", ios::app);
+    
+//     string line;
+//     while(getline(name,line)){
+//         file<<line<<endl;
+//     }
+//     cout<<"Content copied successfully!"<<endl;
+//     name.close();
+//     file.close();
+//     return 0;
+// }
+
+
+
+//! Question: Count vowels & consonants in a file
+
+#include<iostream>
+#include<fstream>
+using namespace std;
+
 int main(){
-    BankAccount b1("Vijay", 12345, 1000);  
-    BankAccount b2(b1);
-    b1.showDetails();
-    b2.showDetails();             
+    ifstream check("sample.txt");
+    char ch;
+    int vowel = 0;
+    int consonant = 0;
+    while(check.get(ch)){
+      if(isalpha(ch)){
+        if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' || ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U'){
+              vowel++;  
+        }else{
+                consonant++;
+        }
+      } 
+    }   
+    cout<<"Vowels: "<<vowel<<endl;
+    cout<<"Consonant: "<<consonant<<endl;                 
     return 0;
 }
