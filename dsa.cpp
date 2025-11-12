@@ -627,7 +627,7 @@
 //         this->next = NULL;
 //     }
 // };
-// // Function to reverse the list and return new head
+//! Function to reverse the list and return new head
 // Node* rev(Node* head) {
 //     Node* prev = NULL;
 //     Node* current = head;
@@ -642,7 +642,7 @@
 //     return prev;  // new head
 // }
 
-// // Function to print the list
+//! Function to print the list
 // void printList(Node* head) {
 //     Node* temp = head;
 //     while (temp != NULL) {
@@ -780,21 +780,95 @@
 
 //! Practise question
 
+// #include<iostream>
+// #include<stack>
+// using namespace std;
+
+// int main(){
+//     stack<string> st;
+//     st.push("(");
+//     st.push("(");
+//     st.push("(");
+//     st.push(")");
+//     st.push(")");
+//     st.push(")");
+
+//     return 0;
+// }
+
+
+
+//! Implementation of stack using linked list
+
+
 #include<iostream>
 #include<stack>
 using namespace std;
+class Node{
+    public:
+    int value;
+    Node *next;
+     Node(){
+        next = NULL;
+     }
+     Node(int d){
+        this->value = d;
+     }
+};
+
+class Stack{
+    public:
+    Node *top;
+    Stack(){
+       top = NULL; 
+    }
+    void push(int d){
+       Node *newNode = new Node(d);
+       newNode->next = top;
+       top = newNode;
+    }
+    
+    void pop(){
+     if(top == NULL) cout<<"Stack underflow";
+      Node *temp = top->next;
+      delete top; 
+      top = temp; 
+    }
+
+    int peek(){
+        if(top == NULL){
+            cout<<"Stack is empty";
+            return -1;
+        } 
+        return top->value;
+    }
+
+    bool isEmpty(){
+        if(top == NULL) return true;
+        return false;
+    }
+};
+
 
 int main(){
-    stack<string> st;
-    st.push("(");
-    st.push("(");
-    st.push("(");
-    st.push(")");
-    st.push(")");
-    st.push(")");
+    //? If an array is palindrome or not
+    // int arr[5] = {1,2,3,2,1};
+    // stack<int> s;
+    // for(int i = 0; i<5; i++){
+    //     s.push(arr[i]);
+    // }
+
+    // for(int i = 0; i<5; i++){
+    //     if(arr[i] == s.top()) s.pop();
+    //     else return false;
+    // }
+
+    // return true;
+    // return 0;
+
+
+
+    //? Celebrity problem
 
     
-
-
-    return 0;
 }

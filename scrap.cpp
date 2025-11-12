@@ -150,3 +150,62 @@
 // }
 
 
+
+
+//! Check is array is a palindrome or not
+
+// #include<iostream>
+// using namespace std;
+// int main(){
+//     int n = 5;
+//     int arr[5] = {1,2,3,2,1};
+
+//     int start = 0;
+//     int end = n-1;
+//     int check = 0;
+//     while(start < end){
+//         if(arr[start++] != arr[end--]) return check;
+//         else check = 1;
+//     }
+
+//     if(check) cout<<"Palindrome";
+//     else cout<<"Not Palindrome";
+
+//     return 0;
+// }
+
+
+
+//! BINARY SEARCH
+
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int n = 5;
+//     int arr[5] = {1,2,3,4,5};
+
+//     int start = 0;
+//     int end = n - 1;
+
+//     int target;
+//     cout<<"Target to find: ";
+//     cin>>target;
+
+//     while(start <= end){
+//         int mid = (start + end)/2;
+//         if(arr[mid] == target) {
+//             cout<<"Target found at index: "<<mid<<endl;
+//             return 0;
+//     }
+//     else if(arr[mid] < target){
+//         start = mid + 1;
+//     }
+//     else{
+//         end = mid - 1;
+//     }
+// }
+// cout<<"No targets in range"<<endl;
+// }
+
+

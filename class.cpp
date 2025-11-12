@@ -1244,25 +1244,28 @@
 
 //! Question: Count vowels & consonants in a file
 
-#include<iostream>
-#include<fstream>
-using namespace std;
+// #include<iostream>
+// #include<fstream>
+// using namespace std;
 
-int main(){
-    ifstream check("sample.txt");
-    char ch;
-    int vowel = 0;
-    int consonant = 0;
-    while(check.get(ch)){
-      if(isalpha(ch)){
-        if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' || ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U'){
-              vowel++;  
-        }else{
-                consonant++;
-        }
-      } 
-    }   
-    cout<<"Vowels: "<<vowel<<endl;
-    cout<<"Consonant: "<<consonant<<endl;                 
-    return 0;
-}
+// int main(){
+//     ifstream check("sample.txt");
+//     char ch;
+//     int vowel = 0;
+//     int consonant = 0;
+//     while(check.get(ch)){
+//       if(isalpha(ch)){
+//         if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' || ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U'){
+//               vowel++;  
+//         }else{
+//                 consonant++;
+//         }
+//       } 
+//     }   
+//     cout<<"Vowels: "<<vowel<<endl;
+//     cout<<"Consonant: "<<consonant<<endl;                 
+//     return 0;
+// }
+
+
+
