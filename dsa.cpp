@@ -801,57 +801,57 @@
 //! Implementation of stack using linked list
 
 
-#include<iostream>
-#include<stack>
-using namespace std;
-class Node{
-    public:
-    int value;
-    Node *next;
-     Node(){
-        next = NULL;
-     }
-     Node(int d){
-        this->value = d;
-     }
-};
+// #include<iostream>
+// #include<stack>
+// using namespace std;
+// class Node{
+//     public:
+//     int value;
+//     Node *next;
+//      Node(){
+//         next = NULL;
+//      }
+//      Node(int d){
+//         this->value = d;
+//      }
+// };
 
-class Stack{
-    public:
-    Node *top;
-    Stack(){
-       top = NULL; 
-    }
-    void push(int d){
-       Node *newNode = new Node(d);
-       newNode->next = top;
-       top = newNode;
-    }
+// class Stack{
+//     public:
+//     Node *top;
+//     Stack(){
+//        top = NULL; 
+//     }
+//     void push(int d){
+//        Node *newNode = new Node(d);
+//        newNode->next = top;
+//        top = newNode;
+//     }
     
-    void pop(){
-     if(top == NULL) cout<<"Stack underflow";
-      Node *temp = top->next;
-      delete top; 
-      top = temp; 
-    }
+//     void pop(){
+//      if(top == NULL) cout<<"Stack underflow";
+//       Node *temp = top->next;
+//       delete top; 
+//       top = temp; 
+//     }
 
-    int peek(){
-        if(top == NULL){
-            cout<<"Stack is empty";
-            return -1;
-        } 
-        return top->value;
-    }
+//     int peek(){
+//         if(top == NULL){
+//             cout<<"Stack is empty";
+//             return -1;
+//         } 
+//         return top->value;
+//     }
 
-    bool isEmpty(){
-        if(top == NULL) return true;
-        return false;
-    }
-};
+//     bool isEmpty(){
+//         if(top == NULL) return true;
+//         return false;
+//     }
+// };
 
 
-int main(){
-    //? If an array is palindrome or not
+// int main(){
+//     //? If an array is palindrome or not
     // int arr[5] = {1,2,3,2,1};
     // stack<int> s;
     // for(int i = 0; i<5; i++){
@@ -868,7 +868,44 @@ int main(){
 
 
 
-    //? Celebrity problem
+//     //? Celebrity problem
 
     
-}
+// }
+
+
+//! Question: Design a minimum stack - SYSTEM DESIGN QUESTION
+
+
+// #include <iostream>
+// #include <stack>
+// using namespace std;
+
+// class MinStack{
+//     stack<int> mainStack, minStack;
+
+//     public:
+//     void push(int val){
+//         mainStack.push(val);
+//         if(minStack.empty() || val <= minStack.top())
+//         minStack.push(val);
+//     }
+
+//     void pop(){
+//         if(mainStack.top() == minStack.top())
+//         minStack.pop();
+//         mainStack.pop();
+//     }
+
+//     int top() {return mainStack.top();}
+//     int getMin(){return minStack.top();}
+// };
+
+// int main() {
+
+// }
+
+
+//! Question: Next greater element 
+
+

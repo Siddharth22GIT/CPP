@@ -1012,9 +1012,9 @@
 //                 arr[i][j] = arr[i][j];
 //             else if (i < j)
 //                 swap(arr[i][j], arr[j][i]);
-            // cout<<arr[i][j]<<" ";
+// cout<<arr[i][j]<<" ";
 //         }
-        // cout<<endl;
+// cout<<endl;
 //     }
 
 //     int left = 0;
@@ -1050,14 +1050,13 @@
 //     Box b;
 //     b.length = 30;
 //     cout<<b.*ptr<<endl;
-    
+
 //     //? If object is a pointer
 //     Box *b1 = &b;
 //     b1->length = 100;
 //     cout<<b1->*ptr;
 //     return 0;
 // }
-
 
 //! MANAGER FUNCTIONS
 
@@ -1068,17 +1067,16 @@
 //     public:
 //     Car(){
 //         speed = 0;
-//     }   
+//     }
 //     void showSpeed(){
 //         cout<<speed<<endl;
-//     } 
+//     }
 // };
 // int main(){
 //     Car c;
-//     c.showSpeed();                    
+//     c.showSpeed();
 //     return 0;
 // }
-
 
 //! Destructor
 
@@ -1104,17 +1102,15 @@
 
 //         }};
 // int main(){
-//     Student s1("Amit", 99);                    
-//     Student s2("Shubh", 98);                    
-//     Student s3("Vijay", 90);    
+//     Student s1("Amit", 99);
+//     Student s2("Shubh", 98);
+//     Student s3("Vijay", 90);
 //     s1.showDetails();
 //     s2.showDetails();
 //     s3.showDetails();
-    
+
 //     return 0;
 // }
-
-
 
 //? Constructor & Destructor practise problem
 
@@ -1152,16 +1148,14 @@
 //         }
 // };
 // int main(){
-//     BankAccount b1("Vijay", 12345, 1000);  
+//     BankAccount b1("Vijay", 12345, 1000);
 //     BankAccount b2(b1);
 //     b1.showDetails();
-//     b2.showDetails();             
+//     b2.showDetails();
 //     return 0;
 // }
 
-
 //! FILE HANDLING IN CPP
-
 
 //? FOR WRITING
 // #include<iostream>
@@ -1173,10 +1167,9 @@
 //     name<<"Hello!"<<endl;
 //     name<<"Are you coding?"<<endl;
 //     name.close();
-//     cout<<"File updated successfully!"<<endl;                    
+//     cout<<"File updated successfully!"<<endl;
 //     return 0;
 // }
-
 
 //? FOR READING
 // #include<iostream>
@@ -1188,17 +1181,15 @@
 //     if(!name){
 //         cout<<"File not found!"<<endl;
 //         return 0;
-//     } 
+//     }
 //     string line;
 //     cout<<"Data in the file is: "<<endl;
 //     while(getline(name, line)){
 //         cout<<line<<endl;
-//     }     
-//     name.close();              
+//     }
+//     name.close();
 //     return 0;
 // }
-
-
 
 //! Question: Count the number of lines in a file
 
@@ -1212,13 +1203,11 @@
 //     string line;
 //     while(getline(file,line)){
 //         count++;
-//     }   
+//     }
 //     cout<<"Number of lines are: "<<count<<endl;
 
 //     return 0;
 // }
-
-
 
 //! Question: Copy the content of one file into another
 
@@ -1229,7 +1218,7 @@
 // int main(){
 //     ifstream name("sample.txt");
 //     ofstream file("file.txt", ios::app);
-    
+
 //     string line;
 //     while(getline(name,line)){
 //         file<<line<<endl;
@@ -1239,8 +1228,6 @@
 //     file.close();
 //     return 0;
 // }
-
-
 
 //! Question: Count vowels & consonants in a file
 
@@ -1256,14 +1243,171 @@
 //     while(check.get(ch)){
 //       if(isalpha(ch)){
 //         if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u' || ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U'){
-//               vowel++;  
+//               vowel++;
 //         }else{
 //                 consonant++;
 //         }
-//       } 
-//     }   
+//       }
+//     }
 //     cout<<"Vowels: "<<vowel<<endl;
-//     cout<<"Consonant: "<<consonant<<endl;                 
+//     cout<<"Consonant: "<<consonant<<endl;
+//     return 0;
+// }
+
+//! Question: Write a program to print words having length > 4 in a file
+
+// #include <iostream>
+// #include <fstream>
+// using namespace std;
+
+// int main()
+// {
+//         ifstream name("file.txt");
+//         if (!name)
+//         {
+//                 cout << "File not found!" << endl;
+//                 return 0;
+//         }
+
+//         string word;
+//         while (name >> word)
+//         {
+//                 if (word.length() > 4)
+//                 {
+//                         cout << word << endl;
+//                 }
+//         }
+//         name.close();
+
+//         return 0;
+// }
+
+//! Question: Search a word in a file
+
+// #include <iostream>
+// #include <fstream>
+// using namespace std;
+
+// void search(string d)
+// {
+//         cout << "Word to search: ";
+//         cin >> d;
+// }
+
+// int main()
+// {
+//         ifstream name("file.txt");
+//         if (!name)
+//         {
+//                 cout << "File not found!" << endl;
+//         }
+//         string target;
+//         search(target);
+//         string word;
+//         bool found = false;
+//         while (name >> word)
+//         {
+//                 if (word == target)
+//                 {
+//                         found = true;
+//                         break;
+//                 }
+//         }
+//         if (found)
+//         cout << "Word found in file";
+//         else
+//         cout << "Word not found";
+//         name.close();
+
+//         return 0;
+// }
+
+
+// #include<iostream>
+// #include<fstream>
+// using namespace std;
+// struct Student{
+//      int roll;
+//      char name[20];
+//      float marks;
+// };
+// int main(){
+//      Student s1 = {1, "Meet", 92.5};
+//      ofstream fout("student.dat", ios::binary);
+//      fout.write((char*)&s1, sizeof(s1));
+//      fout.close();
+
+//      Student s2 = {2, "Sid", 92.5};
+//      ifstream fin("student.dat", ios::binary);
+//      fin.read((char*)&s2, sizeof(s2));
+//      fin.close();
+
+//     cout<<s2.roll<<" "<<s2.name<<" "<<s2.marks<<endl;
+//     return 0;
+// }
+
+
+
+//! Qustion: Create an employee class having data members id and salary. 
+//! Create 3 objects of employee class
+//! Write the data of these 3 objects into a binary file.
+
+//! Count no. of employee records in previously created employee.dat file
+//! Update a employees salary having a specific id
+
+// #include<iostream>
+// #include<fstream>
+// using namespace std;
+
+// class Employee{
+//      public:
+//      int id;
+//      int salary;
+//      Employee(int n, int s){
+//           this->id = n;
+//           this->salary = s;
+//      }
+// };
+
+// int main(){
+//     ofstream file("employee.dat", ios::binary | ios::app);
+
+//     Employee a(01, 1000);                    
+//     Employee b(01, 2000);                    
+//     Employee c(01, 3000);      
+//     file.write((char *)&a, sizeof(a));
+//     file.write((char *)&b, sizeof(b));
+//     file.write((char *)&c, sizeof(c));
+//     file.close();
+    
+//     ifstream file("student.dat", ios::in);
+     
+    
+//     return 0;
+// }
+
+
+
+// #include <iostream>
+// #include <fstream>
+// using namespace std;
+
+// struct Employee {
+//     int id;
+//     int salary;
+// };
+
+// int main() {
+
+//     ofstream ofs("employee.dat", ios::binary | ios::trunc);
+//     Employee emps[3] = {{1,1000}, {2,2000}, {3,3000}};
+//     ofs.write(reinterpret_cast<char*>(emps), sizeof(emps));
+//     ofs.close();
+
+//     ifstream ifs("employee.dat", ios::binary);
+//     ifs.seekg(0, ios::end);
+//     size_t bytes = static_cast<size_t>(ifs.tellg());
+//     cout << "Number of employee records: " << bytes / sizeof(Employee) << endl;
 //     return 0;
 // }
 
