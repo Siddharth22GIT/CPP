@@ -975,24 +975,24 @@
 //? BRUTE FORCE WAY: Sort the array and print the last 3 elements- TC: O(NlogN)
 //? Optimal way is to use a min heap and not max heap
 
-#include<iostream>
-#include<queue>
-using namespace std;
+// #include<iostream>
+// #include<queue>
+// using namespace std;
 
-vector<int> k_largest_elements(vector<int> nums, int k){
-    int n = nums.size();
-    vector<int> ans(k);
+// vector<int> k_largest_elements(vector<int> nums, int k){
+//     int n = nums.size();
+//     vector<int> ans(k);
 
-    priority_queue<int, vector<int>, greater<int>> nums(ans.begin(), ans.begin()+k);
+//     priority_queue<int, vector<int>, greater<int>> nums(ans.begin(), ans.begin()+k);
 
     
-}
+// }
 
-int main(){
-    vector<int> arr = {5,1,3,8,2,7,6};
-    int k = 3;
+// int main(){
+//     vector<int> arr = {5,1,3,8,2,7,6};
+//     int k = 3;
 
-    return 0;
-}
+//     return 0;
+// }
 
 

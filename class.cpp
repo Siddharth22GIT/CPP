@@ -1413,3 +1413,124 @@
 
 
 
+
+//! OPERATOR OVERLOADING 
+
+// #include<iostream>
+// using namespace std;
+// class Food{
+//     int price;
+//     public:
+//     Food(int p):price(p){};
+
+//     void show(){
+//         cout<<"Price is: "<<price<<endl; 
+//     }
+    
+//     //? PRE-INCREMENT
+    // void operator ++(){
+    //     cout<<"Running pre-increment"<<endl;
+    //     ++price;
+    // }
+    
+//     Food operator ++(){
+//         ++price;
+//         return *this;
+//     }
+
+//     //? POST-INCREMENT
+    // void operator ++(int){
+    //     cout<<"Running post-increment"<<endl;
+    //     price++;
+    // }
+
+//     Food operator ++(int){
+//         Food temp = *this;
+//         price++;
+//         return temp;
+//     }
+// };
+// int main(){
+//     Food pizza(200);
+//     pizza.show();
+
+//     Food pizza2 = ++pizza;
+//     Food pizza3 = pizza++;
+//     pizza.show();
+//     pizza2.show();
+//     pizza3.show();
+//     return 0;
+// }
+
+
+//! Question: Write a class Point, overload '-' operator to invert the sign of data members;
+//! overload logical not operator to print the name of the student
+
+
+// #include<iostream>
+// using namespace std;
+// class Point{
+//     int x;
+//     int y;
+//     string name;
+//     public:
+
+//     Point(int a, int b, string n): x(a), y(b), name(n){};
+
+//     void operator -(){
+//         x = -x;
+//         y = -y;
+//     }
+
+//     void show(){
+//         cout<<x<<" ";
+//         cout<<y<<" ";
+//         cout<<name<<endl;
+//     }
+
+//     void operator !(){
+//        cout<<name<<endl;
+//     }
+// };
+// int main(){
+//     Point p(1,2,"Samuel");
+    // p.show();
+    // -p;
+    // p.show();
+//     return 0;
+// }
+
+
+//! OVERLOADING BINARY OPERATORS
+
+#include<iostream>
+using namespace std;
+class Complex{
+    int real;
+    int img;
+    public:
+
+    Complex(int r, int i): real(r), img(i){};
+
+    void show(){
+        cout<<real<<" + i"<<img<<endl;
+    }
+
+    Complex operator +(Complex c){
+        int r = real + c.real;
+        int i = img + c.img;
+
+        return Complex(r,i);
+    }
+
+    bool operator ==(Complex c){
+        if(real == c.real && img == c.img){
+            return true;
+        }else false;
+    }
+};
+int main(){
+    Complex c1(2,3);
+    c1.show();                    
+    return 0;
+}
