@@ -909,3 +909,90 @@
 //! Question: Next greater element 
 
 
+
+
+
+
+//! PRIORITY QUEUE
+
+//? TRAVERSAL
+
+// #include<iostream>
+// #include<queue>
+// using namespace std;
+
+// int main(){
+//     priority_queue<int> pq;
+//     pq.push(1);                    
+//     pq.push(2);                    
+//     pq.push(3);                    
+//     pq.push(4);                    
+//     pq.push(5);   
+    
+//     while(!pq.empty()){
+//         cout<<pq.top()<<" ";
+//         pq.pop();
+//     }
+//     return 0;
+// }
+
+
+//! QUESTION: Sort an array using priority queue
+//? By default the order should be ascending
+
+// #include<iostream>
+// #include<queue>
+// using namespace std;
+
+// void sort_using_heap(vector<int> &arr, int n){
+//     priority_queue<int, vector<int>, greater<int>> pq(arr.begin(), arr.end());
+//     for(int i = 0; i<n; i++){
+//         arr[i] = pq.top();
+//         pq.pop();
+//     }
+// }
+
+// int main(){
+//     vector<int> arr = {5,6,2,3,9,8};
+//     cout<<"Original Array: ";
+//     for(int i = 0; i<6; i++){
+//         cout<<arr[i]<<" ";
+//     }
+//     cout<<endl;
+    // priority_queue<int, vector<int>, greater<int>> pq(arr.begin(), arr.end());
+
+//     cout<<"Sorted Array: ";
+//     sort_using_heap(arr, 6);
+//     for(int i = 0; i<6; i++){
+//         cout<<arr[i]<<" ";
+//     }
+
+//     return 0;
+// }
+
+
+//! K-Largest elements in the array
+//? BRUTE FORCE WAY: Sort the array and print the last 3 elements- TC: O(NlogN)
+//? Optimal way is to use a min heap and not max heap
+
+#include<iostream>
+#include<queue>
+using namespace std;
+
+vector<int> k_largest_elements(vector<int> nums, int k){
+    int n = nums.size();
+    vector<int> ans(k);
+
+    priority_queue<int, vector<int>, greater<int>> nums(ans.begin(), ans.begin()+k);
+
+    
+}
+
+int main(){
+    vector<int> arr = {5,1,3,8,2,7,6};
+    int k = 3;
+
+    return 0;
+}
+
+
