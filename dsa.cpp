@@ -1097,3 +1097,36 @@
 // }
 
 
+//! INFIX, PREFIX, POSTFIX
+
+// #include <iostream>
+// #include <stack>
+// #include <cctype>
+// using namespace std;
+
+// int evaluate(int x, int y, char op){
+//     if(op == '+') return x + y;
+//     if(op == '-') return x - y;
+//     if(op == '*') return x * y;
+//     if(op == '/') return x / y;
+//     return 0;
+// }
+
+// int main(){
+//     string s = "*6+25";
+//     stack<int> st;
+
+//     for(int i = s.size()-1; i >= 0; --i){
+//         if (isdigit(s[i])) {
+//             st.push(s[i] - '0'); 
+//         } else {
+//             int a = st.top(); st.pop();
+//             int b = st.top(); st.pop();
+//             st.push(evaluate(a, b, s[i]));
+//         }
+//     }
+
+//     cout << "Result: " << st.top() << endl;
+//     return 0;
+// }
+
