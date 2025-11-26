@@ -995,4 +995,105 @@
 //     return 0;
 // }
 
+//! BRUTE FORCE WAY TO SOLVE TO FIND THE KTH LARGEST ELEMENT
+
+// #include<iostream>
+// #include<algorithm>
+// using namespace std;
+
+// int main(){
+//     int n = 5;
+//     int arr[n] = {5,6,2,3,9};
+//     int k = 3;
+    // sort(arr, arr+n);
+
+//     //? USING BUBBLE SORT
+//     for(int i = 0; i<n-1; i++){
+//         for(int j = 0; j<n-i-1; j++){
+//             if(arr[j] > arr[j + 1]){
+//                 swap(arr[j], arr[j + 1]);
+//             }
+//         }
+//     }
+
+//     cout<<arr[n-k];
+//     return 0;
+// }
+
+
+//! USING MAX HEAP
+
+// #include<iostream>
+// #include<queue>
+// using namespace std;
+
+// int main(){
+    // vector<int> arr = {5,6,2,3,9};
+    // priority_queue<int> pq(arr.begin(), arr.end());
+    // int k = 3;
+
+    // for(int i = 0; i<k-1; i++){
+    //     pq.pop();
+    // }
+
+    // cout<<pq.top();  
+//     return 0;   
+// }
+
+
+//! USING MIN HEAP
+
+// #include<iostream>
+// #include<queue>
+// #include<vector>
+// using namespace std;
+
+// int main(){
+//     vector<int> arr = {5,6,2,3,9};
+//     size_t n = arr.size();
+//     int k = 3;
+//     priority_queue<int, vector<int>, greater<int>> pq{arr.begin(), arr.begin()+k};
+
+//     for(int i = k; i<n; i++){
+//         if(pq.top() < arr[i]){
+//             pq.pop();
+//             pq.push(arr[i]);
+//         }
+//     }
+//     cout<<pq.top();
+//     return 0;
+// }
+
+
+//! DEQUEUE
+
+// #include<iostream>
+// #include<queue>
+// using namespace std;
+
+// int main(){
+//     deque<int> dq;
+//     dq.push_front(2);
+//     dq.push_back(3);
+//     dq.push_back(4);
+//     dq.push_front(1);
+//     dq.push_back(5);
+
+//     for(int i = 0; i<5; i++){
+//         cout<<dq.front()<<" ";
+//         dq.pop_front();
+//     }
+//     cout<<endl;
+//     for(int i = 0; i<5; i++){
+//         cout<<dq.back()<<" ";
+//         dq.pop_back();
+//     }
+//     cout<<endl;
+
+//     cout<<dq.empty()<<endl;
+//     cout<<dq.size();
+    
+//     return 0;
+// }
+
 

@@ -1322,7 +1322,6 @@
 //         return 0;
 // }
 
-
 // #include<iostream>
 // #include<fstream>
 // using namespace std;
@@ -1346,9 +1345,7 @@
 //     return 0;
 // }
 
-
-
-//! Qustion: Create an employee class having data members id and salary. 
+//! Qustion: Create an employee class having data members id and salary.
 //! Create 3 objects of employee class
 //! Write the data of these 3 objects into a binary file.
 
@@ -1372,21 +1369,18 @@
 // int main(){
 //     ofstream file("employee.dat", ios::binary | ios::app);
 
-//     Employee a(01, 1000);                    
-//     Employee b(01, 2000);                    
-//     Employee c(01, 3000);      
+//     Employee a(01, 1000);
+//     Employee b(01, 2000);
+//     Employee c(01, 3000);
 //     file.write((char *)&a, sizeof(a));
 //     file.write((char *)&b, sizeof(b));
 //     file.write((char *)&c, sizeof(c));
 //     file.close();
-    
+
 //     ifstream file("student.dat", ios::in);
-     
-    
+
 //     return 0;
 // }
-
-
 
 // #include <iostream>
 // #include <fstream>
@@ -1411,10 +1405,7 @@
 //     return 0;
 // }
 
-
-
-
-//! OPERATOR OVERLOADING 
+//! OPERATOR OVERLOADING
 
 // #include<iostream>
 // using namespace std;
@@ -1424,25 +1415,25 @@
 //     Food(int p):price(p){};
 
 //     void show(){
-//         cout<<"Price is: "<<price<<endl; 
+//         cout<<"Price is: "<<price<<endl;
 //     }
-    
+
 //     //? PRE-INCREMENT
-    // void operator ++(){
-    //     cout<<"Running pre-increment"<<endl;
-    //     ++price;
-    // }
-    
+// void operator ++(){
+//     cout<<"Running pre-increment"<<endl;
+//     ++price;
+// }
+
 //     Food operator ++(){
 //         ++price;
 //         return *this;
 //     }
 
 //     //? POST-INCREMENT
-    // void operator ++(int){
-    //     cout<<"Running post-increment"<<endl;
-    //     price++;
-    // }
+// void operator ++(int){
+//     cout<<"Running post-increment"<<endl;
+//     price++;
+// }
 
 //     Food operator ++(int){
 //         Food temp = *this;
@@ -1462,10 +1453,8 @@
 //     return 0;
 // }
 
-
 //! Question: Write a class Point, overload '-' operator to invert the sign of data members;
 //! overload logical not operator to print the name of the student
-
 
 // #include<iostream>
 // using namespace std;
@@ -1494,43 +1483,246 @@
 // };
 // int main(){
 //     Point p(1,2,"Samuel");
-    // p.show();
-    // -p;
-    // p.show();
+// p.show();
+// -p;
+// p.show();
+//     return 0;
+// }
+
+//! OVERLOADING BINARY OPERATORS
+
+// #include<iostream>
+// using namespace std;
+// class Complex{
+//     int real;
+//     int img;
+//     public:
+
+//     Complex(int r, int i): real(r), img(i){};
+
+//     void show(){
+//         cout<<real<<" + i"<<img<<endl;
+//     }
+
+//     Complex operator +(Complex c){
+//         int r = real + c.real;
+//         int i = img + c.img;
+
+//         return Complex(r,i);
+//     }
+
+//     bool operator ==(Complex c){
+//         if(real == c.real && img == c.img){
+//             return true;
+//         }else false;
+//     }
+// };
+// int main(){
+//     Complex c1(2,3);
+//     c1.show();
+//     return 0;
+// }
+
+//! QUESTION: Overloading * operator to find the dot product of two vectors
+
+// #include<iostream>
+// using namespace std;
+// class Vector2D{
+//     int x;
+//     int y;
+// public:
+// Vector2D(int x, int y): x(x), y(y){};
+
+// void show(){
+//     cout<<x<<"i + "<<y<<"j"<<endl;
+// }
+
+// int operator *(Vector2D b){
+//     return x*b.x+y*b.y;
+// }
+// };
+// int main(){
+//     Vector2D a(2,4);
+//     Vector2D b(5,6);
+
+//     cout<<a*b;
+
+//     return 0;
+// }
+
+// //! Overloading [] operator
+
+// #include<iostream>
+// #include<vector>
+// using namespace std;
+
+// class Demo{
+//     vector<int> v;
+//     public:
+
+//     Demo(vector<int> v){
+//         this->v = v;
+//     }
+
+//     void show(){
+//         for(int num: v){
+//             cout<<num<<" ";
+//         }
+//     }
+
+//     void operator [](int x){
+//         for (int i = 0; i<v.size(); i++) {
+//             v[i] *= x;
+//         }
+//     }
+
+// };
+
+// int main(){
+//     Demo v({1,2,3,4});
+//     v.show();
+//     v[2];
+//     cout<<endl;
+//     v.show();
 //     return 0;
 // }
 
 
-//! OVERLOADING BINARY OPERATORS
+
+//! Overloading () operator to find the summ of first k elements of  vector
+
+// #include <iostream>
+// #include <vector>
+// using namespace std;
+
+// class Demo
+// {
+//     vector<int> v;
+
+// public:
+//     Demo(vector<int> v)
+//     {
+//         this->v = v;
+//     }
+
+//     void show()
+//     {
+//         for (int num : v)
+//         {
+//             cout << num << " ";
+//         }
+//     }
+
+//     int operator()(int k)
+//     {
+//         int result = 0;
+//         for (int i = 0; i < k; i++)
+//         {
+//             if(k > v.size()){
+//                 cout<<"K is overflowing"<<endl;
+//                 return -1;
+//             }else{
+//                 result += v[i];
+//             }   
+//         }
+//         return result;
+//     }
+// };
+
+// int main()
+// {   
+//     Demo v({1, 2, 3, 4});
+//     v.show();
+//     cout << endl;
+//     cout << v(2) << endl;
+//     cout << v(3) << endl;
+//     cout << v(4) << endl;
+//     cout << v(0) << endl;
+//     cout << v(5) << endl;
+//     return 0;
+// }
+
+
+//! Overloading + operator to merge two arrays
+
+// #include <iostream>
+// #include <vector>
+// using namespace std;
+
+// class Demo
+// {
+//     vector<int> v;
+
+// public:
+//     Demo(vector<int> v)
+//     {
+//         this->v = v;
+//     }
+
+//     void show()
+//     {
+//         for (int num : v)
+//         {
+//             cout << num << " ";
+//         }
+//     }
+
+//    vector<int> operator + (Demo b){
+//     vector<int> final;
+//     for(int num: v){
+//         final.push_back(num);
+//     }
+//     for(int num: b.v){
+//         final.push_back(num);
+//     }
+//     return final;
+//    }
+// };
+
+// int main()
+// {   
+//     Demo v1({1, 2, 3});
+//     Demo v2({3,4});
+
+//     Demo v3(v1 + v2);
+//     v3.show();
+
+//     return 0;
+// }
+
+
+
+//! Overloading << to >>;
 
 #include<iostream>
 using namespace std;
-class Complex{
-    int real;
-    int img;
+
+class Student{
+    int x;
     public:
 
-    Complex(int r, int i): real(r), img(i){};
-
+    Student(int x): x(x){};
     void show(){
-        cout<<real<<" + i"<<img<<endl;
+        cout<<x<<endl;
+    }
+    int operator <<(int n){
+        return x = x + n;
     }
 
-    Complex operator +(Complex c){
-        int r = real + c.real;
-        int i = img + c.img;
-
-        return Complex(r,i);
-    }
-
-    bool operator ==(Complex c){
-        if(real == c.real && img == c.img){
-            return true;
-        }else false;
+    int operator >>(int n){
+        return x = x + n;
     }
 };
+
 int main(){
-    Complex c1(2,3);
-    c1.show();                    
+    Student s(5);
+    Student s2(10);
+    s.show();
+
+    cout<<(s<<1);
+    cout<<endl;
+    s2.show();
+    cout<<(s2>>1);
+
     return 0;
 }
