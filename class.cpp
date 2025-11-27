@@ -1694,35 +1694,137 @@
 
 //! Overloading << to >>;
 
-#include<iostream>
-using namespace std;
+// #include<iostream>
+// using namespace std;
 
-class Student{
-    int x;
-    public:
+// class Student{
+//     int x;
+//     public:
 
-    Student(int x): x(x){};
-    void show(){
-        cout<<x<<endl;
-    }
-    int operator <<(int n){
-        return x = x + n;
-    }
+//     Student(int x): x(x){};
+//     void show(){
+//         cout<<x<<endl;
+//     }
+//     int operator <<(int n){
+//         return x = x + n;
+//     }
 
-    int operator >>(int n){
-        return x = x + n;
-    }
-};
+//     int operator >>(int n){
+//         return x = x + n;
+//     }
+// };
 
-int main(){
-    Student s(5);
-    Student s2(10);
-    s.show();
+// int main(){
+//     Student s(5);
+//     Student s2(10);
+//     s.show();
 
-    cout<<(s<<1);
-    cout<<endl;
-    s2.show();
-    cout<<(s2>>1);
+//     cout<<(s<<1);
+//     cout<<endl;
+//     s2.show();
+//     cout<<(s2>>1);
 
-    return 0;
-}
+//     return 0;
+// }
+
+
+
+//? Reving Ternary operator
+// #include<iostream>
+// using namespace std;
+
+// int main(){
+//     int a = 5;
+//     int b = 4;
+    
+//     (a>b)? cout<<"a is larger" : cout<<"b is larger";
+//     return 0;
+// }
+
+
+
+//! INHERITANCE
+
+// #include<iostream>
+// using namespace std;
+
+// class Father{
+//     public:
+//     void show_surname(){
+//         cout<<"xyz"<<endl;
+//     }
+// };
+
+// class Son: public Father{
+
+// };
+// int main(){
+//     Father f;
+//     Son s;
+//     f.show_surname();
+//     s.show_surname();                    
+//     return 0;
+// }
+
+
+// #include<iostream>
+// using namespace std;
+
+// class Animal{
+//     public: 
+//     void eat(){
+//         cout<<"Eating"<<endl;
+//     }
+// };
+
+// class Dog: public Animal{
+//     public:
+    
+//     void bark(){
+//         cout<<"Barking"<<endl;
+//     }
+// };
+// int main(){
+//     Animal a;
+//     Dog tommy;
+
+//     a.eat();
+//     tommy.bark();
+//     tommy.eat();
+//     return 0;
+// }
+
+
+
+//! Constructor in inheritance
+
+// #include<iostream>
+// using namespace std;
+// class Base{
+//     public:
+//     Base(){
+//         cout<<"This is base class"<<endl;
+//     }
+// };
+
+// class Derived: public Base{
+//     public:
+//     Derived(){
+//         cout<<"This is derived class"<<endl;
+//     }
+// };
+
+
+// class Ultra: public Derived{
+//     public:
+//     Ultra(){
+//         cout<<"This is another dervied class"<<endl;
+//     }
+// };
+// int main(){
+//     Ultra u;               
+//     return 0;
+// }
+
+
+
