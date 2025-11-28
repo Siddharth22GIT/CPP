@@ -463,7 +463,6 @@
 //     return 0;
 // }
 
-
 //! Deletion at the end
 
 // #include <iostream>
@@ -483,7 +482,7 @@
 //     Node *dummy = new Node;
 //     Node *temp = head;
 //     dummy->next = head;
-    
+
 //     while(temp->next != NULL){
 //         temp = temp->next;
 //         dummy = dummy->next;
@@ -494,7 +493,7 @@
 // }
 
 // int main()
-// {   
+// {
 //     Node *head = new Node;
 //     Node *second = new Node;
 //     Node *tail = new Node;
@@ -512,7 +511,7 @@
 //         head = head->next;
 //     }
 //     deletefromend(head);
-    
+
 //     for(int i = 0; i<3; i++){
 //         cout<<head->value<<endl;
 //         head = head->next;
@@ -521,7 +520,6 @@
 // }
 
 //! Deletion of a target value node
-
 
 // #include<iostream>
 // using namespace std;
@@ -574,20 +572,19 @@
 //     Node *node2 = new Node(20);
 //     Node *node3 = new Node(30);
 //     Node *node4 = new Node(40);
-//     Node *tail = new Node(50);     
-    
+//     Node *tail = new Node(50);
+
 //     head->next = node2;
 //     node2->next = node3;
 //     node3->next = node4;
 //     node4->next = tail;
 //     tail->next = NULL;
-    
+
 //     Print(head);
 //     deleteNode(head, 2);
 //     Print(head);
 //     return 0;
 // }
-
 
 //? When we dont have the head
 
@@ -610,7 +607,6 @@
 //     temp->next = NULL;
 //     delete temp;
 // }
-
 
 //! Reversing a linked list
 
@@ -674,7 +670,6 @@
 //     return 0;
 // }
 
-
 //! DOUBLY LINKED LIST
 
 // #include<iostream>
@@ -688,14 +683,12 @@
 //     this->data = d;
 //     next = NULL;
 //     prev = NULL;
-// }  
+// }
 // };
 // int main(){
-                        
+
 //     return 0;
 // }
-
-
 
 //! STACK AND QUEUE
 
@@ -711,7 +704,7 @@
 //     Stack(){
 //         top = -1;
 //     }
-    
+
 //     //? Push method
 //     void push(int x){
 //         if(top == 4){
@@ -741,7 +734,6 @@
 //         return arr[top];
 //     }
 
-
 //     //? Is-Empty
 //     bool is_empty(){
 //         if(top == -1){
@@ -761,22 +753,21 @@
 // };
 
 // int main(){
-    // stack<int> st;
-    // st.push(1);
-    // st.push(2);
-    // cout<<st.top()<<endl; //! This is the Peek function in STL
-    // st.display();
-    // st.pop();
-    // st.display();     
-    // cout<<st.top();               
-    // st.pop();
-    // st.display();
-    // st.pop();                    
-    // if(st.is_empty()) cout<<"stack is empty";
+// stack<int> st;
+// st.push(1);
+// st.push(2);
+// cout<<st.top()<<endl; //! This is the Peek function in STL
+// st.display();
+// st.pop();
+// st.display();
+// cout<<st.top();
+// st.pop();
+// st.display();
+// st.pop();
+// if(st.is_empty()) cout<<"stack is empty";
 
 //     return 0;
 // }
-
 
 //! Practise question
 
@@ -796,10 +787,7 @@
 //     return 0;
 // }
 
-
-
 //! Implementation of stack using linked list
-
 
 // #include<iostream>
 // #include<stack>
@@ -820,26 +808,26 @@
 //     public:
 //     Node *top;
 //     Stack(){
-//        top = NULL; 
+//        top = NULL;
 //     }
 //     void push(int d){
 //        Node *newNode = new Node(d);
 //        newNode->next = top;
 //        top = newNode;
 //     }
-    
+
 //     void pop(){
 //      if(top == NULL) cout<<"Stack underflow";
 //       Node *temp = top->next;
-//       delete top; 
-//       top = temp; 
+//       delete top;
+//       top = temp;
 //     }
 
 //     int peek(){
 //         if(top == NULL){
 //             cout<<"Stack is empty";
 //             return -1;
-//         } 
+//         }
 //         return top->value;
 //     }
 
@@ -849,33 +837,27 @@
 //     }
 // };
 
-
 // int main(){
 //     //? If an array is palindrome or not
-    // int arr[5] = {1,2,3,2,1};
-    // stack<int> s;
-    // for(int i = 0; i<5; i++){
-    //     s.push(arr[i]);
-    // }
+// int arr[5] = {1,2,3,2,1};
+// stack<int> s;
+// for(int i = 0; i<5; i++){
+//     s.push(arr[i]);
+// }
 
-    // for(int i = 0; i<5; i++){
-    //     if(arr[i] == s.top()) s.pop();
-    //     else return false;
-    // }
+// for(int i = 0; i<5; i++){
+//     if(arr[i] == s.top()) s.pop();
+//     else return false;
+// }
 
-    // return true;
-    // return 0;
-
-
+// return true;
+// return 0;
 
 //     //? Celebrity problem
 
-    
 // }
 
-
 //! Question: Design a minimum stack - SYSTEM DESIGN QUESTION
-
 
 // #include <iostream>
 // #include <stack>
@@ -905,13 +887,7 @@
 
 // }
 
-
-//! Question: Next greater element 
-
-
-
-
-
+//! Question: Next greater element
 
 //! PRIORITY QUEUE
 
@@ -923,19 +899,18 @@
 
 // int main(){
 //     priority_queue<int> pq;
-//     pq.push(1);                    
-//     pq.push(2);                    
-//     pq.push(3);                    
-//     pq.push(4);                    
-//     pq.push(5);   
-    
+//     pq.push(1);
+//     pq.push(2);
+//     pq.push(3);
+//     pq.push(4);
+//     pq.push(5);
+
 //     while(!pq.empty()){
 //         cout<<pq.top()<<" ";
 //         pq.pop();
 //     }
 //     return 0;
 // }
-
 
 //! QUESTION: Sort an array using priority queue
 //? By default the order should be ascending
@@ -959,7 +934,7 @@
 //         cout<<arr[i]<<" ";
 //     }
 //     cout<<endl;
-    // priority_queue<int, vector<int>, greater<int>> pq(arr.begin(), arr.end());
+// priority_queue<int, vector<int>, greater<int>> pq(arr.begin(), arr.end());
 
 //     cout<<"Sorted Array: ";
 //     sort_using_heap(arr, 6);
@@ -969,7 +944,6 @@
 
 //     return 0;
 // }
-
 
 //! K-Largest elements in the array
 //? BRUTE FORCE WAY: Sort the array and print the last 3 elements- TC: O(NlogN)
@@ -985,7 +959,6 @@
 
 //     priority_queue<int, vector<int>, greater<int>> nums(ans.begin(), ans.begin()+k);
 
-    
 // }
 
 // int main(){
@@ -1005,7 +978,7 @@
 //     int n = 5;
 //     int arr[n] = {5,6,2,3,9};
 //     int k = 3;
-    // sort(arr, arr+n);
+// sort(arr, arr+n);
 
 //     //? USING BUBBLE SORT
 //     for(int i = 0; i<n-1; i++){
@@ -1020,7 +993,6 @@
 //     return 0;
 // }
 
-
 //! USING MAX HEAP
 
 // #include<iostream>
@@ -1028,18 +1000,17 @@
 // using namespace std;
 
 // int main(){
-    // vector<int> arr = {5,6,2,3,9};
-    // priority_queue<int> pq(arr.begin(), arr.end());
-    // int k = 3;
+// vector<int> arr = {5,6,2,3,9};
+// priority_queue<int> pq(arr.begin(), arr.end());
+// int k = 3;
 
-    // for(int i = 0; i<k-1; i++){
-    //     pq.pop();
-    // }
-
-    // cout<<pq.top();  
-//     return 0;   
+// for(int i = 0; i<k-1; i++){
+//     pq.pop();
 // }
 
+// cout<<pq.top();
+//     return 0;
+// }
 
 //! USING MIN HEAP
 
@@ -1063,7 +1034,6 @@
 //     cout<<pq.top();
 //     return 0;
 // }
-
 
 //! DEQUEUE
 
@@ -1092,10 +1062,9 @@
 
 //     cout<<dq.empty()<<endl;
 //     cout<<dq.size();
-    
+
 //     return 0;
 // }
-
 
 //! INFIX, PREFIX, POSTFIX
 
@@ -1118,7 +1087,7 @@
 
 //     for(int i = s.size()-1; i >= 0; --i){
 //         if (isdigit(s[i])) {
-//             st.push(s[i] - '0'); 
+//             st.push(s[i] - '0');
 //         } else {
 //             int a = st.top(); st.pop();
 //             int b = st.top(); st.pop();
@@ -1130,3 +1099,46 @@
 //     return 0;
 // }
 
+//! R E C U R S I O N
+//! Question find the sum of first n natural nos
+
+// #include<iostream>
+// using namespace std;
+
+// int sum(int n){
+//     if(n == 1){
+//         return 1;
+//     }
+//     return n + sum(n-1);
+// }
+// int main(){
+//     int n = 5;
+//     cout<<sum(5);
+//     return 0;
+// }
+
+
+
+//! To check if an array is sorted or not
+
+#include <iostream>
+#include <vector>
+using namespace std;
+
+bool checkSort(vector<int> arr, int i)
+{
+    if (i == arr.size() - 1)
+        return true;
+    else if (arr[i] > arr[i + 1])
+        return false;
+    return checkSort(arr, i + 1);
+}
+int main()
+{
+    vector<int> arr = {1, 2, 3, 4, 5};
+    if (checkSort(arr, 0))
+        cout << "Sorted";
+    else
+        cout << "Unsorted";
+    return 0;
+}
