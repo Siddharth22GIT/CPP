@@ -1099,6 +1099,8 @@
 //     return 0;
 // }
 
+
+
 //! R E C U R S I O N
 //! Question find the sum of first n natural nos
 
@@ -1121,24 +1123,132 @@
 
 //! To check if an array is sorted or not
 
-#include <iostream>
-#include <vector>
+// #include <iostream>
+// #include <vector>
+// using namespace std;
+
+// bool checkSort(vector<int> arr, int i)
+// {
+//     if (i == arr.size() - 1)
+//         return true;
+//     else if (arr[i] > arr[i + 1])
+//         return false;
+//     return checkSort(arr, i + 1);
+// }
+// int main()
+// {
+//     vector<int> arr = {1, 2, 3, 4, 5};
+//     if (checkSort(arr, 0))
+//         cout << "Sorted";
+//     else
+//         cout << "Unsorted";
+//     return 0;
+// }
+
+
+
+//! Merging of two sorted arrats
+
+// #include<iostream>
+// #include<vector>
+// using namespace std;
+
+// void merge(vector<int>& v, int start, int end){
+//     vector<int> temp;
+//     int mid = (start + end)/2;
+//     int i = start;
+//     int j = mid + 1;
+
+//     while(i <= mid && j <= end){
+//         if(v[i] < v[j]){
+//             temp.push_back(v[i]);
+//             i++;
+//         }else{
+//             temp.push_back(v[j]);
+//             j++;
+//         }
+//     }
+
+//     while(i <= mid){
+//         temp.push_back(v[i]);
+//         i++;
+//     }
+//     while(j <= end){
+//         temp.push_back(v[j]);
+//         j++;
+//     }
+//     int k = start;
+//     for(int i = 0; i<= temp.size(); i++){
+//         v[k] = temp[i];
+//         k++;
+//     }
+// }
+// int main(){
+//     vector<int> v = {1,5,9,12,2,3,4,6};
+//     merge(v, 0, v.size() - 1);
+    
+//     for(int num: v){
+//         cout<<num<<" ";
+//     }
+//     return 0;
+// }
+
+
+//! Merge Sort
+
+#include<iostream>
+#include<vector>
 using namespace std;
 
-bool checkSort(vector<int> arr, int i)
-{
-    if (i == arr.size() - 1)
-        return true;
-    else if (arr[i] > arr[i + 1])
-        return false;
-    return checkSort(arr, i + 1);
+void merge(vector<int>& v, int start, int end){
+    vector<int> temp;
+    int mid = (start + end)/2;
+    int i = start;
+    int j = mid + 1;
+
+    while(i <= mid && j <= end){
+        if(v[i] < v[j]){
+            temp.push_back(v[i]);
+            i++;
+        }else{
+            temp.push_back(v[j]);
+            j++;
+        }
+    }
+
+    while(i <= mid){
+        temp.push_back(v[i]);
+        i++;
+    }
+    while(j <= end){
+        temp.push_back(v[j]);
+        j++;
+    }
+    int k = start;
+    for(int i = 0; i< temp.size(); i++){
+        v[k] = temp[i];
+        k++;
+    }
 }
-int main()
-{
-    vector<int> arr = {1, 2, 3, 4, 5};
-    if (checkSort(arr, 0))
-        cout << "Sorted";
-    else
-        cout << "Unsorted";
+
+void mergeSort(vector<int> &v, int s, int e){
+    if(s == e){
+        return ;
+    }
+    else{
+        int mid = (s + e)/2;
+        mergeSort(v,s,mid);
+        mergeSort(v,mid+1,e);
+
+        merge(v, s, e);
+    }
+}
+int main(){
+    vector<int> v = {5,3,9,2,4,8};
+    mergeSort(v, 0, v.size() - 1);
+    
+    for(int num: v){
+        cout<<num<< " ";
+    }
     return 0;
 }
