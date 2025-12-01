@@ -1196,59 +1196,88 @@
 
 //! Merge Sort
 
+// #include<iostream>
+// #include<vector>
+// using namespace std;
+
+// void merge(vector<int>& v, int start, int end){
+//     vector<int> temp;
+//     int mid = (start + end)/2;
+//     int i = start;
+//     int j = mid + 1;
+
+//     while(i <= mid && j <= end){
+//         if(v[i] < v[j]){
+//             temp.push_back(v[i]);
+//             i++;
+//         }else{
+//             temp.push_back(v[j]);
+//             j++;
+//         }
+//     }
+
+//     while(i <= mid){
+//         temp.push_back(v[i]);
+//         i++;
+//     }
+//     while(j <= end){
+//         temp.push_back(v[j]);
+//         j++;
+//     }
+//     int k = start;
+//     for(int i = 0; i< temp.size(); i++){
+//         v[k] = temp[i];
+//         k++;
+//     }
+// }
+
+// void mergeSort(vector<int> &v, int s, int e){
+//     if(s == e){
+//         return ;
+//     }
+//     else{
+//         int mid = (s + e)/2;
+//         mergeSort(v,s,mid);
+//         mergeSort(v,mid+1,e);
+
+//         merge(v, s, e);
+//     }
+// }
+// int main(){
+//     vector<int> v = {5,3,9,2,4,8};
+//     mergeSort(v, 0, v.size() - 1);
+    
+//     for(int num: v){
+//         cout<<num<< " ";
+//     }
+//     return 0;
+// }
+
+
+
+//! B I N A R Y   T R E E
+
 #include<iostream>
-#include<vector>
 using namespace std;
 
-void merge(vector<int>& v, int start, int end){
-    vector<int> temp;
-    int mid = (start + end)/2;
-    int i = start;
-    int j = mid + 1;
+struct Node{
+    int val;
+    Node * left;
+    Node * right;
 
-    while(i <= mid && j <= end){
-        if(v[i] < v[j]){
-            temp.push_back(v[i]);
-            i++;
-        }else{
-            temp.push_back(v[j]);
-            j++;
-        }
+    Node(int d){
+        this->val = d;
     }
+};
 
-    while(i <= mid){
-        temp.push_back(v[i]);
-        i++;
-    }
-    while(j <= end){
-        temp.push_back(v[j]);
-        j++;
-    }
-    int k = start;
-    for(int i = 0; i< temp.size(); i++){
-        v[k] = temp[i];
-        k++;
-    }
-}
-
-void mergeSort(vector<int> &v, int s, int e){
-    if(s == e){
-        return ;
-    }
-    else{
-        int mid = (s + e)/2;
-        mergeSort(v,s,mid);
-        mergeSort(v,mid+1,e);
-
-        merge(v, s, e);
-    }
-}
 int main(){
-    vector<int> v = {5,3,9,2,4,8};
-    mergeSort(v, 0, v.size() - 1);
+    Node *root = new Node(1);                    
+    Node *leftchild = new Node(2);                    
+    Node *rightchild = new Node(3);       
     
-    for(int num: v){
-        cout<<num<< " ";
-    }
+    root->left = leftchild;
+    root->right = rightchild;
+
+    
     return 0;
 }
