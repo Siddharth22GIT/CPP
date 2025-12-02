@@ -1278,6 +1278,5 @@ int main(){
     root->left = leftchild;
     root->right = rightchild;
 
-    
     return 0;
 }

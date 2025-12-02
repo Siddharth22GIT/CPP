@@ -1796,7 +1796,7 @@
 
 
 
-//! Constructor in inheritance
+//! Constructor inheritance
 
 // #include<iostream>
 // using namespace std;
@@ -1828,36 +1828,36 @@
 
 
 
-#include<iostream>
-using namespace std;
-class Employee{
-    public:
-    int employee_id;
-    string name;
-    int salary;
-    string role;
-    void company(){
-        cout<<"I work in Apple"<<endl;
-    }
-};
-class Manager: public Employee{
-    public:
-    int manager_id;
-    string team_name;
-    int team_size;
-    void boss(){
-        cout<<"I am the manager"<<endl;
-    }
-};
-int main(){
-    Employee e;
-    Manager m;
+// #include<iostream>
+// using namespace std;
+// class Employee{
+//     public:
+//     int employee_id;
+//     string name;
+//     int salary;
+//     string role;
+//     void company(){
+//         cout<<"I work in Apple"<<endl;
+//     }
+// };
+// class Manager: public Employee{
+//     public:
+//     int manager_id;
+//     string team_name;
+//     int team_size;
+//     void boss(){
+//         cout<<"I am the manager"<<endl;
+//     }
+// };
+// int main(){
+//     Employee e;
+//     Manager m;
 
-    e.company();
-    m.boss();
-    m.company();                    
-    return 0;
-}
+//     e.company();
+//     m.boss();
+//     m.company();                    
+//     return 0;
+// }
 
 
 
