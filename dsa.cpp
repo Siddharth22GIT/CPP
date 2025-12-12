@@ -1257,26 +1257,55 @@
 
 //! B I N A R Y   T R E E
 
-#include<iostream>
-using namespace std;
+// #include<iostream>
+// using namespace std;
 
-struct Node{
-    int val;
-    Node * left;
-    Node * right;
+// struct Node{
+//     int val;
+//     Node * left;
+//     Node * right;
 
-    Node(int d){
-        this->val = d;
-    }
-};
+//     Node(int d){
+//         this->val = d;
+//     }
+// };
 
-int main(){
-    Node *root = new Node(1);                    
-    Node *leftchild = new Node(2);                    
-    Node *rightchild = new Node(3);       
+// int main(){
+//     Node *root = new Node(1);                    
+//     Node *leftchild = new Node(2);                    
+//     Node *rightchild = new Node(3);       
     
-    root->left = leftchild;
-    root->right = rightchild;
+//     root->left = leftchild;
+//     root->right = rightchild;
 
-    return 0;
-}
+//     return 0;
+// }
+
+
+
+//! Traversal of Binary Tree
+
+// #include<iostream>
+// #include<queue>
+// using namespace std;
+// class Node{
+//     int val;
+//     Node *left;
+//     Node *right;
+// public:
+//     void bfs(Node* root){
+//     queue<Node*> q;
+//     q.push(root);
+//     while(!q.empty()){
+        
+//     }
+// }
+// };
+
+// int main(){
+                        
+//     return 0;
+// }
+
+
+

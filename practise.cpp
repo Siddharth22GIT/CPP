@@ -619,28 +619,28 @@
 // }
 
 
-#include<iostream>
+// #include<iostream>
 
-using namespace std;
-class Node{
-    public:
-    int value;
-    Node *next;
+// using namespace std;
+// class Node{
+//     public:
+//     int value;
+//     Node *next;
 
-    Node(int d){
-        this->value = d;
-        this->next = NULL;
-    }
-};
-int main(){
-    Node *head1 = new Node(1);
-    Node *n1 = new Node(2);
-    Node *n2 = new Node(3);
-    Node *n3 = new Node(4);
+//     Node(int d){
+//         this->value = d;
+//         this->next = NULL;
+//     }
+// };
+// int main(){
+//     Node *head1 = new Node(1);
+//     Node *n1 = new Node(2);
+//     Node *n2 = new Node(3);
+//     Node *n3 = new Node(4);
     
-    head1->next = n1;
-    n1->next = n2;
-    n2->next = n3;
+//     head1->next = n1;
+//     n1->next = n2;
+//     n2->next = n3;
 
     // int position;
     // cin>>position;
@@ -744,12 +744,9 @@ int main(){
     // for(int i = 0; i<n ;i++){
     //     cout<<arr[i]<<" ";
     // }
-
-
     
-    return 0;
-}
-
+//     return 0;
+// }
 
 
 
