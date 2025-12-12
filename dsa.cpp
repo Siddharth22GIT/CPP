@@ -1309,3 +1309,18 @@
 
 
 
+//! TOWER OF HANOI
+
+#include<iostream>
+using namespace std;
+
+void toh(int n, char source, char target, char helper){
+    if(n == 0) return;
+    toh(n - 1, source, helper, target);
+    cout<<"Move disk "<<n<<" from "<<source<<" to "<<target<<endl;
+    toh(n - 1, helper, target, source);
+}
+int main(){
+    toh(3, 'A', 'C', 'B');                    
+    return 0;
+}
