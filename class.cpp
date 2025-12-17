@@ -1861,3 +1861,190 @@
 
 
 
+//! POlYMORPHISM 
+
+// #include<iostream>
+// using namespace std;
+
+// class Printer{
+//     public:
+//     void print(int x){
+//         cout<<"Int: "<<x<<endl;
+//     }
+//     void print(string s){
+//         cout<<"String: "<<s<<endl;
+//     }
+// };
+// int main(){
+//     Printer p;
+//     p.print(2);
+//     p.print("Steve");                     
+//     return 0;
+// }
+
+
+// #include<iostream>
+// using namespace std;
+
+// class Point{
+//     public:
+//     int x, y;
+    
+//     Point(int x, int y):x(x), y(y){}
+//     Point operator +(Point p){
+//         return Point(x +p.x, y + p.y);
+//     }
+//     void show(){
+//         cout<<"x:"<<x<<" y:"<<y<<endl;
+//     }
+// };
+// int main(){
+//     Point p1(1,2);                     
+//     Point p2(3,4);                     
+//     Point p3 = p1 + p2;
+//     p3.show();
+//     return 0;
+// }
+
+
+
+// #include<iostream>
+// using namespace std;
+
+// class Base{
+//     public:
+
+//     void show(){
+//         cout<<"Base show"<<endl;
+//     }
+// };
+
+// class Derived: public Base{
+//     public:
+//         void show(){
+//             cout<<"Derived show"<<endl;
+//         }
+// };
+// int main(){
+//     Base *b = new Derived();
+//     Derived * d = new Derived();
+
+//     b->show();
+//     d->show();                    
+//     return 0;
+// }
+
+
+
+// #include<iostream>
+// using namespace std;
+
+// class Base{
+//     public:
+//     virtual void show(){
+//         cout<<"Base show"<<endl;
+//     }
+// };
+
+// class Derived: public Base{
+//     public:
+//         void show(){
+//             cout<<"Derived show"<<endl;
+//         }
+// };
+// int main(){
+//     Base *b = new Derived();
+//     Derived * d = new Derived();
+//     Base *c = new Base();
+//     b->show();
+//     d->show();           
+//     c->show();         
+//     return 0;
+// }
+
+
+
+//! VIRTUAL BASE
+
+// #include<iostream>
+// using namespace std;
+// class Base{
+//     public:
+//     virtual~Base(){
+//         cout<<"Base destructor"<<endl;
+//     }
+// };
+
+// class Derived: public Base{
+//     public:
+//     ~Derived(){
+//         cout<<"Derived destructor"<<endl;
+//     }
+// };
+// int main(){
+//     Base * b = new Derived();
+//     delete b;
+//     return 0;
+// }
+
+
+//! Memory Leak
+
+#include<iostream>
+using namespace std;
+void leak(){
+    int *p = new int[10];
+}
+
+void no_leak(){
+    int *p = new int[10];
+    delete p;
+}
+
+class Base{
+    public:
+    virtual~Base(){
+        cout<<"Base destroyed"<<endl;
+    }
+};
+
+class Derived: public Base{
+    int *data = new int[5];
+public:
+    ~Derived(){
+        delete data;
+        cout<<"Derived destroyed"<<endl;
+    }
+};
+int main(){
+    Base *b = new Derived();
+    delete b;                    
+    return 0;
+}
+
+void leak(){
+    int *p = new int(10);
+    p = new int(20);
+    delete p;
+}
+
+void no_leak(){
+    int *p = new int(10);
+    delete p;
+    p = new int(20);
+    delete p;
+}
+
+void allocate_memory_1(){
+    int *p = new int[100000000];
+}
+
+void allocate_memory_2(){
+    try{
+        int *p = new int[1000000000];
+    }
+    catch(bad_alloc& e){
+        cout<<"Memory allocation failure"<<endl;
+    }
+}
+
