@@ -1311,16 +1311,70 @@
 
 //! TOWER OF HANOI
 
-#include<iostream>
+// #include<iostream>
+// using namespace std;
+
+// void toh(int n, char source, char target, char helper){
+//     if(n == 0) return;
+//     toh(n - 1, source, helper, target);
+//     cout<<"Move disk "<<n<<" from "<<source<<" to "<<target<<endl;
+//     toh(n - 1, helper, target, source);
+// }
+// int main(){
+//     toh(3, 'A', 'C', 'B');                    
+//     return 0;
+// }
+
+
+//! GRAPHS
+
+
+#include <iostream>
+#include <vector>
+#include <queue>
 using namespace std;
 
-void toh(int n, char source, char target, char helper){
-    if(n == 0) return;
-    toh(n - 1, source, helper, target);
-    cout<<"Move disk "<<n<<" from "<<source<<" to "<<target<<endl;
-    toh(n - 1, helper, target, source);
+void bfs(vector<vector<int>>& graph, int start) {
+    int n = graph.size();
+    vector<bool> visited(n, false);
+    queue<int> q;
+
+    visited[start] = true;
+    q.push(start);
+
+    while (!q.empty()) {
+        int node = q.front();
+        q.pop();
+        cout << node << " ";
+
+        for (int neighbor : graph[node]) {
+            if (!visited[neighbor]) {
+                visited[neighbor] = true;
+                q.push(neighbor);
+            }
+        }
+    }
 }
-int main(){
-    toh(3, 'A', 'C', 'B');                    
+
+int main() {
+    // Example graph: adjacency list
+    // 0 -> 1, 2
+    // 1 -> 0, 3, 4
+    // 2 -> 0, 4
+    // 3 -> 1, 5
+    // 4 -> 1, 2, 5
+    // 5 -> 3, 4
+    vector<vector<int>> graph = {
+        {1, 2},     // 0
+        {0, 3, 4},  // 1
+        {0, 4},     // 2
+        {1, 5},     // 3
+        {1, 2, 5},  // 4
+        {3, 4}      // 5
+    };
+    cout << "BFS traversal starting from node 0: ";
+    bfs(graph, 0);
+    cout << endl;
     return 0;
 }
+
