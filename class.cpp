@@ -1990,61 +1990,124 @@
 
 //! Memory Leak
 
-#include<iostream>
-using namespace std;
-void leak(){
-    int *p = new int[10];
-}
+// #include<iostream>
+// using namespace std;
+// void leak(){
+//     int *p = new int[10];
+// }
 
-void no_leak(){
-    int *p = new int[10];
-    delete p;
-}
+// void no_leak(){
+//     int *p = new int[10];
+//     delete p;
+// }
 
-class Base{
-    public:
-    virtual~Base(){
-        cout<<"Base destroyed"<<endl;
-    }
-};
+// class Base{
+//     public:
+//     virtual~Base(){
+//         cout<<"Base destroyed"<<endl;
+//     }
+// };
 
-class Derived: public Base{
-    int *data = new int[5];
-public:
-    ~Derived(){
-        delete data;
-        cout<<"Derived destroyed"<<endl;
-    }
-};
-int main(){
-    Base *b = new Derived();
-    delete b;                    
-    return 0;
-}
+// class Derived: public Base{
+//     int *data = new int[5];
+// public:
+//     ~Derived(){
+//         delete data;
+//         cout<<"Derived destroyed"<<endl;
+//     }
+// };
+// int main(){
+//     Base *b = new Derived();
+//     delete b;                    
+//     return 0;
+// }
 
-void leak(){
-    int *p = new int(10);
-    p = new int(20);
-    delete p;
-}
+// void leak(){
+//     int *p = new int(10);
+//     p = new int(20);
+//     delete p;
+// }
 
-void no_leak(){
-    int *p = new int(10);
-    delete p;
-    p = new int(20);
-    delete p;
-}
+// void no_leak(){
+//     int *p = new int(10);
+//     delete p;
+//     p = new int(20);
+//     delete p;
+// }
 
-void allocate_memory_1(){
-    int *p = new int[100000000];
-}
+// void allocate_memory_1(){
+//     int *p = new int[100000000];
+// }
 
-void allocate_memory_2(){
-    try{
-        int *p = new int[1000000000];
-    }
-    catch(bad_alloc& e){
-        cout<<"Memory allocation failure"<<endl;
-    }
-}
+// void allocate_memory_2(){
+//     try{
+//         int *p = new int[1000000000];
+//     }
+//     catch(bad_alloc& e){
+//         cout<<"Memory allocation failure"<<endl;
+//     }
+// }
 
+
+
+
+//! PURE VIRTUAL FUNCTION
+
+// #include<iostream>
+// using namespace std;
+
+// class Character{
+//     public:
+//     virtual void attack() = 0;
+//     virtual void defend() = 0;
+// };
+
+// class Hero: public Character{
+//     public:
+//     void attack(){
+//         cout<<"Hero is attacking"<<endl;
+//     }
+//     void defend(){
+//         cout<<"Hero is defending"<<endl;
+//     }
+// };
+
+// class Villain: public Character{
+//     public:
+//     void attack(){
+//         cout<<"Villain is attacking"<<endl;
+//     }
+//     void defend(){
+//         cout<<"Villain is defending"<<endl;
+//     }
+// };
+
+// class sideKick: public Character{
+//     public:
+//     void attack(){
+//         cout<<"Sidekick is attacking"<<endl;
+//     }
+//     void defend(){
+//         cout<<"Sidekick went into hiding"<<endl;
+//     }
+// };
+
+// int main(){
+//     Character * a = new Hero();
+//     Character * b = new Villain();
+//     Character * c = new sideKick();
+
+//     a->attack();
+//     b->defend();
+//     b->attack();
+//     a->defend();
+//     c->defend();
+//     c->attack();
+//     a->attack();
+//     b->attack();
+
+//     delete a;
+//     delete b;
+//     delete c;
+//     return 0;
+// }
