@@ -2119,9 +2119,13 @@
 using namespace std;
 
 int main(){
-    pair<int, pair<int,int>> p = {1, {2,8}};
+    // pair<int, pair<int,int>> p = {1, {2,8}};
     
-    cout<<p.first<<" "<<p.second.first<<" "<<p.second.second;
+    // cout<<p.first<<" "<<p.second.first<<" "<<p.second.second;
+
+    pair<int,int> nums[] = {{1,2}, {3,4}, {4,5}, {6,7}};
+
+    cout<<nums[2].first;
     return 0;
 }
 
