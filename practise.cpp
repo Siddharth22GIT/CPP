@@ -750,3 +750,36 @@
 
 
 
+//? VECTOR
+
+#include<iostream>
+#include<bits/stdc++.h>
+using namespace std;
+
+int main(){
+    int n = 5;
+    vector<int> v(n, 0);
+    for(int n: v){
+        cout<<n<<" ";
+    }
+    cout<<endl;
+    cout<<v.size()<<endl;
+
+    v.resize(10);
+    for(int n: v){
+        cout<<n<<" ";
+    }
+    cout<<endl;
+
+    string s = "he is the GOAT";
+    cout<<s<<endl;
+
+    cout<<s.append(" CR7");
+    cout<<endl;
+    cout<<s.substr(3, s.size());
+    cout<<endl;
+
+    string a = "12345";
+    cout<<stoi(a)<<endl;
+    return 0;
+}
