@@ -12,3 +12,7 @@
 
 SYNTAX - pair<int, int> p;
 
+###  VECTOR
+
+1. Vector provides dynamic expansion and contraction of the space.
+2. Mostly used in leetcode and competitive probs.
