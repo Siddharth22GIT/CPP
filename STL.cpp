@@ -159,3 +159,50 @@
 // }
 
 
+
+//? MAP/UNORDERED MAP
+
+//! MAP - stores key value pairs with keys in sorted order
+//! UNORDERED MAP - stores key value pairs in random order
+
+
+#include<bits/stdc++.h>
+using namespace std;
+
+int main(){
+    
+    //? MAP
+    // map<int,int> mp;
+    // mp.emplace(1,2);
+    // mp.emplace(3,4);
+    // mp.emplace(5,6);
+    // mp.emplace(7,8);
+
+    // //! Printing all keys of a map
+    // for(auto x: mp){
+    //     cout<<x.first<<endl;
+    // }
+
+    // //! Erasing all elements of a map
+    // mp.erase(mp.begin(), mp.end());
+
+
+//     //? UNORDERED MAP
+
+//     unordered_map<int,int> mp;
+//     mp.emplace(1,2);
+//     mp.emplace(3,4);
+//     mp.emplace(5,6);
+
+//     //! Printing all keys
+    // for(auto x: mp){
+    //     cout<<x.first<<endl;
+    // }
+
+//     //! Erase function
+//     mp.erase(mp.begin());
+
+//     return 0;
+// }
+
+
