@@ -166,10 +166,10 @@
 //! UNORDERED MAP - stores key value pairs in random order
 
 
-#include<bits/stdc++.h>
-using namespace std;
+// #include<bits/stdc++.h>
+// using namespace std;
 
-int main(){
+// int main(){
     
     //? MAP
     // map<int,int> mp;
@@ -202,6 +202,35 @@ int main(){
 //     //! Erase function
 //     mp.erase(mp.begin());
 
+//     return 0;
+// }
+
+
+
+//? LIST
+//! Similar to vector
+
+
+// #include<bits/stdc++.h>
+// using namespace std;
+
+// int main(){
+    
+//     list<int> ls;
+//     ls.push_back(1); 
+//     ls.push_back(3); 
+//     ls.push_back(2); 
+//     ls.push_back(4); 
+//     ls.push_back(5); 
+//     ls.emplace_back(22);
+//     ls.emplace_front(28);
+
+//     for(int x: ls){
+//         cout<<x<<" ";
+//     }
+
+//     ls.erase(ls.begin(), ls.end());
+//     cout<<ls.size();
 //     return 0;
 // }
 
