@@ -235,3 +235,37 @@
 // }
 
 
+
+//? DEQUE
+//! Again similar to vector and list
+
+// #include<bits/stdc++.h>
+// using namespace std;
+
+// int main(){
+//     deque<int> dq;
+    
+//     dq.push_back(1);
+//     dq.push_front(9);
+//     dq.push_back(4);
+//     dq.push_back(2);
+//     dq.push_back(3);
+//     dq.push_back(5);
+//     dq.emplace_back(22);
+//     dq.emplace_front(28);
+
+//     for(int x: dq){
+//         cout<<x<<endl;
+//     }
+
+//     cout<<dq.size()<<endl;
+//     cout<<dq.front()<<endl;
+//     cout<<dq.back()<<endl;
+
+//     while(!dq.empty()){
+//         cout<<dq.front()<<" ";
+//         dq.pop_front();
+//     }
+
+//     return 0;
+// }
