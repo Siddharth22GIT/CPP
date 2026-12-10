@@ -106,3 +106,56 @@
 
 
 
+// //? SET/UNORDERED SET
+
+// //! SET - stores unique elements in a sorted order all the operations usually take O(log N) time.
+
+// //! UNORDERED SET - stores unique elements but in a random order, all the operations usually take O(1) time.
+
+
+// #include<bits/stdc++.h>
+// using namespace std;
+
+// int main(){
+
+//     //? SET
+//     // set<int> st;
+//     // st.insert(1);
+//     // st.insert(2);
+//     // st.insert(6);
+//     // st.insert(4);
+//     // st.insert(5);
+//     // st.emplace(3);
+
+//     // cout<<st.size()<<endl;
+
+//     //! Erase function
+//     // st.erase(st.begin());
+
+
+//     //! Printing all elements of a set
+//     // for(auto it: st){
+//     //     cout<<it<<" ";
+//     // }
+
+//     //! Clear function
+//     // st.clear();
+    
+
+//     // //? UNORDERED SET
+//     // unordered_set<int> st;
+//     // st.emplace(2);
+//     // st.emplace(1);
+//     // st.emplace(4);
+//     // st.emplace(3);
+//     // st.insert(5);
+    
+//     // //! Printing all elements of an unordered map
+//     // for(int x: st){
+//     //     cout<<x<<" ";
+//     // }
+
+//     return 0;
+// }
+
+
