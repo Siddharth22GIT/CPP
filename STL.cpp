@@ -62,7 +62,47 @@
 
 
 
+//? PRIORITY QUEUE (MAX-HEAP and MIN-HEAP)
 
+// #include<bits/stdc++.h>
+// using namespace std;
+
+// int main(){
+//     //! MAX HEAP - Elements arranged in descending order.
+//     // priority_queue<int> pq;
+
+//     // pq.push(1);
+//     // pq.push(8);
+//     // pq.push(2);
+//     // pq.push(4);
+//     // pq.push(5);
+
+//     // pq.emplace(6);
+
+//     //! Printing elements of a priority queue
+//     // while(!pq.empty()){
+//     //     cout<<pq.top()<<endl;
+//     //     pq.pop();
+//     // }
+
+
+//     //! MIN-HEAP - Elements arranges in ascending order.
+//     // priority_queue<int, vector<int>, greater<int>> pq;
+//     // pq.emplace(22);
+//     // pq.emplace(131);
+//     // pq.emplace(5);
+//     // pq.emplace(99);
+//     // pq.emplace(10);
+    
+//     // cout<<"Size: "<<pq.size()<<endl;
+
+//     // while(!pq.empty()){
+//     //     cout<<pq.top()<<endl;
+//     //     pq.pop();
+//     // }
+
+//     // return 0;
+// }
 
 
 
