@@ -16,3 +16,9 @@ SYNTAX - pair<int, int> p;
 
 1. Vector provides dynamic expansion and contraction of the space.
 2. Mostly used in leetcode and competitive probs.
+
+
+### STRING
+
+1. Strings works like vectors on the higher level but has some 
+addtional functions to support manipulation and stuff. 
