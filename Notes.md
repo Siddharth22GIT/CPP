@@ -22,3 +22,16 @@ SYNTAX - pair<int, int> p;
 
 1. Strings works like vectors on the higher level but has some 
 addtional functions to support manipulation and stuff. 
+
+
+### GRAPHS
+1. Anything that has nodes/vertices and is connected with edges is known as a graph.
+
+2. Graphs can be directed and undirected. They can also be cyclic and acyclic.
+
+3. Directed graphs have direction in their edges, so 1-2 doesn't mean 2-1 automatically. Whereas undirected graph has edges with no directions so 1-2 also means 2-1.
+
+4. Degree of a node is known as the no. of edges going in or out of the node.
+
+* Total degree of an undirected graph = 2 * no. of edges. 
+
