@@ -35,3 +35,7 @@ addtional functions to support manipulation and stuff.
 
 * Total degree of an undirected graph = 2 * no. of edges. 
 
+5. You can represent graphs using 2 methods 
+ a. Adjacency matrix
+ b. Adjacency list
+
