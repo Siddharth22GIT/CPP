@@ -1,3 +1,8 @@
+## ALGORITHM
+ - A set of instructions to solve a problem.
+
+
+
 # STL - Standard template Library
 
 - Used to make our code shorter by providing us containers, algorithms, functions etc..
