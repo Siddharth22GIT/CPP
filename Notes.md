@@ -44,3 +44,4 @@ addtional functions to support manipulation and stuff.
  a. Adjacency matrix
  b. Adjacency list
 
+6. Topological sort is used on DAG. TC: O(V + E)
