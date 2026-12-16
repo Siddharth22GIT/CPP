@@ -752,34 +752,75 @@
 
 //? VECTOR
 
-#include<iostream>
+// #include<iostream>
+// #include<bits/stdc++.h>
+// using namespace std;
+
+// int main(){
+//     int n = 5;
+//     vector<int> v(n, 0);
+//     for(int n: v){
+//         cout<<n<<" ";
+//     }
+//     cout<<endl;
+//     cout<<v.size()<<endl;
+
+//     v.resize(10);
+//     for(int n: v){
+//         cout<<n<<" ";
+//     }
+//     cout<<endl;
+
+//     string s = "he is the GOAT";
+//     cout<<s<<endl;
+
+//     cout<<s.append(" CR7");
+//     cout<<endl;
+//     cout<<s.substr(3, s.size());
+//     cout<<endl;
+
+//     string a = "12345";
+//     cout<<stoi(a)<<endl;
+//     return 0;
+// }
+
+
+
 #include<bits/stdc++.h>
+#include<queue>
 using namespace std;
 
 int main(){
-    int n = 5;
-    vector<int> v(n, 0);
-    for(int n: v){
-        cout<<n<<" ";
+    queue<int> q;
+    q.push(1);
+    q.push(2);
+    q.push(3);
+    q.push(4);
+    q.push(5);
+
+    // cout<<q.front()<<endl;
+    // q.pop();
+    // cout<<q.front()<<endl;
+    // cout<<q.size()<<endl;
+
+    priority_queue<int, vector<int>, greater<int>> pq;
+    priority_queue<int> qp;
+    pq.push(1);
+    pq.push(2);
+    pq.push(3);
+    qp.emplace(1);
+    qp.emplace(2);
+    qp.emplace(3);
+
+
+    while(!pq.empty() && !qp.empty()){
+        cout<<pq.top()<<endl;
+        cout<<qp.top()<<endl;
+        pq.pop();
+        qp.pop();
     }
-    cout<<endl;
-    cout<<v.size()<<endl;
 
-    v.resize(10);
-    for(int n: v){
-        cout<<n<<" ";
-    }
-    cout<<endl;
+    
 
-    string s = "he is the GOAT";
-    cout<<s<<endl;
-
-    cout<<s.append(" CR7");
-    cout<<endl;
-    cout<<s.substr(3, s.size());
-    cout<<endl;
-
-    string a = "12345";
-    cout<<stoi(a)<<endl;
     return 0;
 }
