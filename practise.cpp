@@ -549,33 +549,33 @@
 
 //     n3->prev = n2;
 
-    // Node *dummy = new Node(28);
+// Node *dummy = new Node(28);
 
-    // int position;
-    // int count = 1;
+// int position;
+// int count = 1;
 
-    // cin>>position;
+// cin>>position;
 
-    // if(position == 1){
-    //     dummy->next = temp;
-    //     temp->prev = dummy;
-    //     head = dummy;
-    // }else{
+// if(position == 1){
+//     dummy->next = temp;
+//     temp->prev = dummy;
+//     head = dummy;
+// }else{
 
-    //     while(count < position - 1){
-    //         temp = temp->next;
-    //         count++;
-    //     }
+//     while(count < position - 1){
+//         temp = temp->next;
+//         count++;
+//     }
 
-    //     dummy->next = temp->next;
-    //     temp->next = dummy;
-    //     dummy->prev = temp;
-    // }
+//     dummy->next = temp->next;
+//     temp->next = dummy;
+//     dummy->prev = temp;
+// }
 
-    // Node *dummy = new Node(0);
-    // dummy->next = temp->next;
-    // head = temp->next;
-    // delete temp;
+// Node *dummy = new Node(0);
+// dummy->next = temp->next;
+// head = temp->next;
+// delete temp;
 
 //     Node *dummy = new Node(0);
 //     dummy->next = head;
@@ -598,17 +598,16 @@
 //         head = temp;
 //     }else{
 
-        
 //         while (count < position - 1)
 //         {
 //             temp = temp->next;
 //             dummy = dummy->next;
 //             count++;
 //         }
-        
+
 //         dummy->next = temp->next;
 //         delete temp;
-        
+
 //     }
 //     while (head != NULL)
 //     {
@@ -617,7 +616,6 @@
 //     }
 //     return 0;
 // }
-
 
 // #include<iostream>
 
@@ -637,118 +635,115 @@
 //     Node *n1 = new Node(2);
 //     Node *n2 = new Node(3);
 //     Node *n3 = new Node(4);
-    
+
 //     head1->next = n1;
 //     n1->next = n2;
 //     n2->next = n3;
 
-    // int position;
-    // cin>>position;
+// int position;
+// cin>>position;
 
-    // int count = 0;
-    // Node *dummy = new Node(0);
-    // dummy->next = head1;
-    
-    // Node *temp = head1;
-    // if(position == 1){
-    //     dummy->next = temp->next;
-    //     head1 = temp->next;
-    //     delete temp;
-    // }else{
+// int count = 0;
+// Node *dummy = new Node(0);
+// dummy->next = head1;
 
-    //     while(count < position - 1){
-    //         temp = temp->next;
-    //         dummy = dummy->next;
-    //         count++;
-    //     }
-        
-    //     dummy->next = temp->next;
-    //     temp->next = NULL;
-    //     delete temp;
-    // }
+// Node *temp = head1;
+// if(position == 1){
+//     dummy->next = temp->next;
+//     head1 = temp->next;
+//     delete temp;
+// }else{
 
-    // Node *prev = NULL;
-    // Node *curr = head1;
-    // Node *next = head1->next;
+//     while(count < position - 1){
+//         temp = temp->next;
+//         dummy = dummy->next;
+//         count++;
+//     }
 
-    // while(curr != NULL){
-    //     curr->next = prev;
-    //     prev = curr;
-    //     curr = next;
-    //     if(next != NULL)
-    //     next = next->next;
-    // }
-
-    // head1 = prev;
-
-
-    // Node *prev = NULL;
-    // Node *curr = head1;
-    // Node *next = head1->next;
-
-    // while(curr != NULL){
-    //     curr->next = prev;
-    //     prev = curr;
-    //     curr = next;
-    //     if(next != NULL)
-    //     next = next->next;
-    // }
-
-    // head1 = prev;   
-    // Node *newhead = head1;
-    // while(newhead != NULL){
-    //     cout<<newhead->value<<" ";
-    //     newhead = newhead->next;
-    // }
-
-    // Node *head2 = new Node(5);
-    // Node *n4 = new Node(6);
-    // Node *n5 = new Node(7);
-    // Node *n6 = new Node(8);
-
-    // head2->next = n4;
-    // n4->next = n5;
-    // n5->next = n6;
-
-    // int odd1 = 0;
-    // int odd2 = 0;
-
-    // Node *temp1 = head1;
-    // while(temp1 != NULL){
-    //     if(temp1->value % 2 != 0){
-    //         odd1++;
-    //     }
-    //     temp1 = temp1->next;
-    // }
-
-    // Node *temp2 = head2;
-    // while(temp2 != NULL){
-    //     if(temp2->value % 2 != 0){
-    //         odd2++;
-    //     }
-    //     temp2 = temp2->next;
-    // }
-
-    // cout<<" No. of Odd elements in list 1 are: "<<odd1<<endl;
-    // cout<<" No. of Odd elements in list 2 are: "<<odd2<<endl;
-
-    // int n = 5;
-    // int arr[5] = {1,2,3,4,5};
-    // int start = 0;
-    // int end = n-1;
-
-    // while(start < end){
-    //     swap(arr[start++], arr[end--]);
-    // }
-
-    // for(int i = 0; i<n ;i++){
-    //     cout<<arr[i]<<" ";
-    // }
-    
-//     return 0;
+//     dummy->next = temp->next;
+//     temp->next = NULL;
+//     delete temp;
 // }
 
+// Node *prev = NULL;
+// Node *curr = head1;
+// Node *next = head1->next;
 
+// while(curr != NULL){
+//     curr->next = prev;
+//     prev = curr;
+//     curr = next;
+//     if(next != NULL)
+//     next = next->next;
+// }
+
+// head1 = prev;
+
+// Node *prev = NULL;
+// Node *curr = head1;
+// Node *next = head1->next;
+
+// while(curr != NULL){
+//     curr->next = prev;
+//     prev = curr;
+//     curr = next;
+//     if(next != NULL)
+//     next = next->next;
+// }
+
+// head1 = prev;
+// Node *newhead = head1;
+// while(newhead != NULL){
+//     cout<<newhead->value<<" ";
+//     newhead = newhead->next;
+// }
+
+// Node *head2 = new Node(5);
+// Node *n4 = new Node(6);
+// Node *n5 = new Node(7);
+// Node *n6 = new Node(8);
+
+// head2->next = n4;
+// n4->next = n5;
+// n5->next = n6;
+
+// int odd1 = 0;
+// int odd2 = 0;
+
+// Node *temp1 = head1;
+// while(temp1 != NULL){
+//     if(temp1->value % 2 != 0){
+//         odd1++;
+//     }
+//     temp1 = temp1->next;
+// }
+
+// Node *temp2 = head2;
+// while(temp2 != NULL){
+//     if(temp2->value % 2 != 0){
+//         odd2++;
+//     }
+//     temp2 = temp2->next;
+// }
+
+// cout<<" No. of Odd elements in list 1 are: "<<odd1<<endl;
+// cout<<" No. of Odd elements in list 2 are: "<<odd2<<endl;
+
+// int n = 5;
+// int arr[5] = {1,2,3,4,5};
+// int start = 0;
+// int end = n-1;
+
+// while(start < end){
+//     swap(arr[start++], arr[end--]);
+// }
+
+// for(int i = 0; i<n ;i++){
+//     cout<<arr[i]<<" ";
+// }
+
+//     return 0;
+// }
 
 //? VECTOR
 
@@ -784,13 +779,12 @@
 //     return 0;
 // }
 
-
-
-#include<bits/stdc++.h>
-#include<queue>
+#include <bits/stdc++.h>
+#include <queue>
 using namespace std;
 
-int main(){
+int main()
+{
     queue<int> q;
     q.push(1);
     q.push(2);
@@ -806,21 +800,22 @@ int main(){
     priority_queue<int, vector<int>, greater<int>> pq;
     priority_queue<int> qp;
     pq.push(1);
+
     pq.push(2);
     pq.push(3);
+
     qp.emplace(1);
     qp.emplace(2);
     qp.emplace(3);
-
-
-    while(!pq.empty() && !qp.empty()){
-        cout<<pq.top()<<endl;
-        cout<<qp.top()<<endl;
+    while (!pq.empty() && !qp.empty())
+    {
+        cout << pq.top() << endl;
+        cout << qp.top() << endl;
         pq.pop();
         qp.pop();
     }
 
-    
+    //! Priority queue uses a stack to maintain elements in a descending order in general and this is called a max heap. But if you use the min heap then you reverse the order and the elements are stored in ascending order.
 
     return 0;
 }
