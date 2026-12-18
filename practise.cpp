@@ -779,43 +779,63 @@
 //     return 0;
 // }
 
-#include <bits/stdc++.h>
-#include <queue>
+// #include <bits/stdc++.h>
+// #include <queue>
+// using namespace std;
+
+// int main()
+// {
+//     queue<int> q;
+//     q.push(1);
+//     q.push(2);
+//     q.push(3);
+//     q.push(4);
+//     q.push(5);
+
+//     // cout<<q.front()<<endl;
+//     // q.pop();
+//     // cout<<q.front()<<endl;
+//     // cout<<q.size()<<endl;
+
+//     priority_queue<int, vector<int>, greater<int>> pq;
+//     priority_queue<int> qp;
+//     pq.push(1);
+
+//     pq.push(2);
+//     pq.push(3);
+
+//     qp.emplace(1);
+//     qp.emplace(2);
+//     qp.emplace(3);
+//     while (!pq.empty() && !qp.empty())
+//     {
+//         cout << pq.top() << endl;
+//         cout << qp.top() << endl;
+//         pq.pop();
+//         qp.pop();
+//     }
+
+//     //! Priority queue uses a stack to maintain elements in a descending order in general and this is called a max heap. But if you use the min heap then you reverse the order and the elements are stored in ascending order.
+
+//     return 0;
+// }
+
+
+
+//! MAP
+
+#include<bits/stdc++.h>
 using namespace std;
 
-int main()
-{
-    queue<int> q;
-    q.push(1);
-    q.push(2);
-    q.push(3);
-    q.push(4);
-    q.push(5);
-
-    // cout<<q.front()<<endl;
-    // q.pop();
-    // cout<<q.front()<<endl;
-    // cout<<q.size()<<endl;
-
-    priority_queue<int, vector<int>, greater<int>> pq;
-    priority_queue<int> qp;
-    pq.push(1);
-
-    pq.push(2);
-    pq.push(3);
-
-    qp.emplace(1);
-    qp.emplace(2);
-    qp.emplace(3);
-    while (!pq.empty() && !qp.empty())
-    {
-        cout << pq.top() << endl;
-        cout << qp.top() << endl;
-        pq.pop();
-        qp.pop();
+int main(){
+    unordered_map<int,int> mp;
+    vector<int> v = {1,2,3,4,5,2,4,6,8,9,0,8,6,3,2,2,4,5,7,9,0,7,4,3,1,3,5,7,8,9,6,5,3,3,2,4,5,6,8};
+    for(int x: v){
+        mp[x]++;
     }
 
-    //! Priority queue uses a stack to maintain elements in a descending order in general and this is called a max heap. But if you use the min heap then you reverse the order and the elements are stored in ascending order.
-
+    for(auto x: mp){
+        cout<<x.first<<"-"<<x.second<<endl;
+    }
     return 0;
 }
