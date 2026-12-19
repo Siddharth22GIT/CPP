@@ -47,3 +47,12 @@ addtional functions to support manipulation and stuff.
 6. Topological sort is used on DAG. TC: O(V + E)
 
 7. DAG - Directed acyclic graph
+
+
+
+## MAPS - maps are data structures used to store data in key value pairs. 
+
+1. There are two types of maps: Ordered and Unordered map
+
+2. Ordered map stores unique keys in sorted order and an unordered map stores keys in random order
+
