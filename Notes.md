@@ -2,7 +2,6 @@
  - A set of instructions to solve a problem.
 
 
-
 # STL - Standard template Library
 
 - Used to make our code shorter by providing us containers, algorithms, functions etc..
@@ -50,7 +49,7 @@ addtional functions to support manipulation and stuff.
 
 
 
-## MAPS - maps are data structures used to store data in key value pairs. 
+### MAPS - maps are data structures used to store data in key value pairs. 
 
 1. There are two types of maps: Ordered and Unordered map
 
