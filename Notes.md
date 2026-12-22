@@ -61,3 +61,6 @@ addtional functions to support manipulation and stuff.
 1. There are again two types of sets: Ordered and Unordered sets
 
 2. Ordered set stores data in sorted order and unordered set stores data in random order.
+
+
+### STOI - A function to covert strings to integers. 
