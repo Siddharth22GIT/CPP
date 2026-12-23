@@ -64,3 +64,4 @@ addtional functions to support manipulation and stuff.
 
 
 ### STOI - A function to covert strings to integers. 
+

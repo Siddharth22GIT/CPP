@@ -1547,6 +1547,15 @@
 // };
 
 
+//! HOUSE ROBBER
+int maxProfit(int ind, vector<int>& nums, vector<int>& dp){
+    int n = nums.size();
+    if(ind >= n) return 0;
+    if(dp[ind] != -1) return dp[ind];
+    int rob = nums[ind] + maxProfit(ind+2, nums, dp);
+    int skip = maxProfit(ind+1, nums, dp);
+    return dp[ind] = max(rob, skip);
+}
 
 //! GRAPHS
 //? Taking input and storing of an undirected graph
@@ -1569,3 +1578,6 @@ int main(){
     
     return 0;
 }
+
+
+
