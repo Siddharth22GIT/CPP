@@ -825,21 +825,43 @@
 
 
 //! MAP
+// #include<bits/stdc++.h>
+// using namespace std;
+
+// int main(){
+//     unordered_map<int,int> mp;
+//     vector<int> v = {1,2,3,4,5,2,4,6,8,9,0,8,6,3,2,2,4,5,7,9,0,7,4,3,1,3,5,7,8,9,6,5,3,3,2,4,5,6,8};
+//     for(int x: v){
+//         mp[x]++;
+//     }
+
+//     for(auto x: mp){
+//         cout<<x.first<<"-"<<x.second<<endl;
+//     }
+//     return 0;
+// }
+
+
+//! SET
+
 #include<bits/stdc++.h>
 using namespace std;
 
 int main(){
-    unordered_map<int,int> mp;
-    vector<int> v = {1,2,3,4,5,2,4,6,8,9,0,8,6,3,2,2,4,5,7,9,0,7,4,3,1,3,5,7,8,9,6,5,3,3,2,4,5,6,8};
-    for(int x: v){
-        mp[x]++;
-    }
+    unordered_set<int> st;
+    st.emplace(1);
+    st.emplace(2);
+    st.emplace(3);
 
-    for(auto x: mp){
-        cout<<x.first<<"-"<<x.second<<endl;
+    st.insert(11);
+    st.insert(23);
+
+    for(int n: st){
+        cout<<n<<" ";
     }
+    cout<<endl;
+    cout<<"Size of the set is: "<<st.size()<<endl;
+
+    
     return 0;
 }
-
-
-//! 
