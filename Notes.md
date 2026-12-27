@@ -3,11 +3,10 @@
 
 
 # STL - Standard template Library
-
 - Used to make our code shorter by providing us containers, algorithms, functions etc..
 
 
-## Containers
+## Containers - Data structures that help us store different types of data in different formats.
 
 ### Pairs
 
@@ -26,7 +25,6 @@ SYNTAX - pair<int, int> p;
 
 1. Strings works like vectors on the higher level but has some 
 addtional functions to support manipulation and stuff. 
-
 
 
 ### GRAPHS
@@ -65,4 +63,36 @@ addtional functions to support manipulation and stuff.
 
 
 ### STOI - A function to covert strings to integers. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
