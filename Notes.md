@@ -65,9 +65,12 @@ addtional functions to support manipulation and stuff.
 ### STOI - A function to covert strings to integers. 
 
 
+### TREES 
+1. A tree is a hierarchical data structure used to organize and represent data in a parent–child relationship.
+2. It consists of nodes, where the topmost node is called the root, and every other node can have one or more child nodes.
 
 
-
+![alt text](image.png)
 
 
 
