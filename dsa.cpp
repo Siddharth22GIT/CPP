@@ -1852,3 +1852,27 @@
 // }
 
 
+
+//! Coin change problem
+
+
+// int coinChange(vector<int>& coins, int amount) {
+
+//     sort(coins.rbegin(), coins.rend());
+
+//     int count = 0;
+
+//     for (int coin : coins) {
+
+//         if (amount >= coin) {
+
+//             count += amount / coin;
+//             amount %= coin;
+//         }
+//     }
+
+//     if (amount != 0)
+//         return -1;
+
+//     return count;
+// }
