@@ -1724,3 +1724,30 @@
 //     return ans;
 // }
 
+
+
+//! BIN PACKING
+
+// int binPacking(vector<int>& a, int capacity) {
+//     sort(a.rbegin(), a.rend());
+
+//     vector<int> bins;
+
+//     for (int x : a) {
+//         bool placed = false;
+
+//         for (int i = 0; i < bins.size(); i++) {
+//             if (bins[i] + x <= capacity) {
+//                 bins[i] += x;
+//                 placed = true;
+//                 break;
+//             }
+//         }
+
+//         if (!placed)
+//             bins.push_back(x);
+//     }
+
+//     return bins.size();
+// }
+
