@@ -1583,49 +1583,91 @@
 
 
 
-#include <bits/stdc++.h>
-using namespace std;
+// #include <bits/stdc++.h>
+// using namespace std;
 
-struct Job {
-    int id, deadline, profit;
-};
+// struct Job {
+//     int id, deadline, profit;
+// };
 
-bool cmp(Job a, Job b) {
-    return a.profit > b.profit;
-}
+// bool cmp(Job a, Job b) {
+//     return a.profit > b.profit;
+// }
 
-int main() {
-    vector<Job> jobs = {
-        {1, 2, 100},
-        {2, 1, 19},
-        {3, 2, 27},
-        {4, 1, 25},
-        {5, 3, 15}
-    };
+// int main() {
+//     vector<Job> jobs = {
+//         {1, 2, 100},
+//         {2, 1, 19},
+//         {3, 2, 27},
+//         {4, 1, 25},
+//         {5, 3, 15}
+//     };
 
-    sort(jobs.begin(), jobs.end(), cmp);
+//     sort(jobs.begin(), jobs.end(), cmp);
 
-    int n = jobs.size();
-    int maxDeadline = 0;
+//     int n = jobs.size();
+//     int maxDeadline = 0;
 
-    for (auto j : jobs)
-        maxDeadline = max(maxDeadline, j.deadline);
+//     for (auto j : jobs)
+//         maxDeadline = max(maxDeadline, j.deadline);
 
-    vector<int> slot(maxDeadline + 1, -1);
+//     vector<int> slot(maxDeadline + 1, -1);
 
-    int count = 0, profit = 0;
+//     int count = 0, profit = 0;
 
-    for (auto j : jobs) {
-        for (int t = j.deadline; t >= 1; t--) {
-            if (slot[t] == -1) {
-                slot[t] = j.id;
-                count++;
-                profit += j.profit;
-                break;
-            }
-        }
-    }
+//     for (auto j : jobs) {
+//         for (int t = j.deadline; t >= 1; t--) {
+//             if (slot[t] == -1) {
+//                 slot[t] = j.id;
+//                 count++;
+//                 profit += j.profit;
+//                 break;
+//             }
+//         }
+//     }
 
-    cout << count << " " << profit;
-}
+//     cout << count << " " << profit;
+// }
+
+
+
+//! Minimum product subset of an array
+
+// int minProduct(vector<int>& a) {
+//     int n = a.size();
+
+//     if (n == 1) return a[0];
+
+//     long long prod = 1;
+//     int neg = 0, zero = 0;
+//     int maxNeg = INT_MIN;
+//     int minPos = INT_MAX;
+
+//     for (int x : a) {
+//         if (x == 0) zero++;
+//         if (x < 0) {
+//             neg++;
+//             maxNeg = max(maxNeg, x);
+//         }
+//         if (x > 0)
+//             minPos = min(minPos, x);
+//     }
+
+//     if (neg == 0) {
+//         if (zero > 0) return 0;
+//         return minPos;
+//     }
+
+//     for (int x : a) {
+//         if (neg % 2 == 0 && x == maxNeg) {
+//             maxNeg = INT_MIN;
+//             continue;
+//         }
+
+//         prod *= x;
+//     }
+
+//     return prod;
+// }
+
 
