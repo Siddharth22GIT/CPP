@@ -1548,36 +1548,84 @@
 
 
 //! HOUSE ROBBER
-int maxProfit(int ind, vector<int>& nums, vector<int>& dp){
-    int n = nums.size();
-    if(ind >= n) return 0;
-    if(dp[ind] != -1) return dp[ind];
-    int rob = nums[ind] + maxProfit(ind+2, nums, dp);
-    int skip = maxProfit(ind+1, nums, dp);
-    return dp[ind] = max(rob, skip);
-}
+// int maxProfit(int ind, vector<int>& nums, vector<int>& dp){
+//     int n = nums.size();
+//     if(ind >= n) return 0;
+//     if(dp[ind] != -1) return dp[ind];
+//     int rob = nums[ind] + maxProfit(ind+2, nums, dp);
+//     int skip = maxProfit(ind+1, nums, dp);
+//     return dp[ind] = max(rob, skip);
+// }
 
 //! GRAPHS
 //? Taking input and storing of an undirected graph
 
-#include<bits/stdc++.h>
+// #include<bits/stdc++.h>
+// using namespace std;
+
+// int main(){
+//     int n, m;
+//     cin>>n>>m;
+
+//     int adj[n+1][m+1];
+//     for(int i = 0; i<m; i++){
+//         int u, v;
+//         cin>>u>>v; 
+//         adj[u][v] = 1;
+//         adj[v][u] = 1;
+//     }  
+//     return 0;
+// }
+
+
+//! CP
+//! Job Sequencing
+
+
+
+#include <bits/stdc++.h>
 using namespace std;
 
-int main(){
-    int n, m;
-    cin>>n>>m;
+struct Job {
+    int id, deadline, profit;
+};
 
-    int adj[n+1][m+1];
-    for(int i = 0; i<m; i++){
-        int u, v;
-        cin>>u>>v; 
-        adj[u][v] = 1;
-        adj[v][u] = 1;
-    }  
-    
-    
-    return 0;
+bool cmp(Job a, Job b) {
+    return a.profit > b.profit;
 }
 
+int main() {
+    vector<Job> jobs = {
+        {1, 2, 100},
+        {2, 1, 19},
+        {3, 2, 27},
+        {4, 1, 25},
+        {5, 3, 15}
+    };
 
+    sort(jobs.begin(), jobs.end(), cmp);
+
+    int n = jobs.size();
+    int maxDeadline = 0;
+
+    for (auto j : jobs)
+        maxDeadline = max(maxDeadline, j.deadline);
+
+    vector<int> slot(maxDeadline + 1, -1);
+
+    int count = 0, profit = 0;
+
+    for (auto j : jobs) {
+        for (int t = j.deadline; t >= 1; t--) {
+            if (slot[t] == -1) {
+                slot[t] = j.id;
+                count++;
+                profit += j.profit;
+                break;
+            }
+        }
+    }
+
+    cout << count << " " << profit;
+}
 
