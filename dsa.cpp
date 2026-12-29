@@ -1671,3 +1671,40 @@
 // }
 
 
+//! maximum product subset of an array
+
+// long long maxProduct(vector<int>& a) {
+//     int n = a.size();
+
+//     if (n == 1) return a[0];
+
+//     sort(a.begin(), a.end());
+
+//     int neg = 0;
+//     int zero = 0;
+//     int lastNeg = -1;
+
+//     long long prod = 1;
+
+//     for (int x : a) {
+//         if (x < 0) {
+//             neg++;
+//             lastNeg = x;
+//         }
+//         if (x == 0) zero++;
+//         if (x != 0)
+//             prod *= x;
+//     }
+
+//     if (neg == 0) {
+//         if (zero > 0) return 0;
+//         return a[0];
+//     }
+
+//     if (neg % 2 != 0) {
+//         prod /= lastNeg;
+//     }
+
+//     return prod;
+// }
+
