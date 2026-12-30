@@ -1902,3 +1902,31 @@
 
 
 
+//! NAIVE PATTERN SEARCH
+
+#include <bits/stdc++.h>
+using namespace std;
+
+void naiveSearch(string text, string pat) {
+    int n = text.size();
+    int m = pat.size();
+
+    for(int i = 0; i <= n-m; i++) {
+        int j;
+
+        for(j = 0; j < m; j++) {
+            if(text[i+j] != pat[j])
+                break;
+        }
+
+        if(j == m)
+            cout << "Found at index " << i << endl;
+    }
+}
+
+int main() {
+    string text = "ABABABC";
+    string pat = "ABC";
+
+    naiveSearch(text, pat);
+}
