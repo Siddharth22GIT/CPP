@@ -2022,3 +2022,42 @@ int main() {
 
 
 //! 2027 New year
+
+
+
+//! JUMP SEARCH
+
+#include <iostream>
+#include <vector>
+#include <cmath>
+using namespace std;
+
+int jumpSearch(vector<int>& arr, int target) {
+    int n = arr.size();
+    int step = sqrt(n);
+    int prev = 0;
+
+    while (prev < n &&
+           arr[min(step, n) - 1] < target) {
+
+        prev = step;
+        step += sqrt(n);
+
+        if (prev >= n)
+            return -1;
+    }
+
+    while (prev < min(step, n)) {
+        if (arr[prev] == target)
+            return prev;
+
+        prev++;
+    }
+
+    return -1;
+}
+
+int main() {
+    vector<int> arr = {1, 3, 5, 7, 9, 11, 13, 15, 17};
+    cout << jumpSearch(arr, 11);
+}
